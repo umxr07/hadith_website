@@ -353,5 +353,51 @@ const hadiths = [
   "source": "Sahih al-Bukhari 3554",
   "grade": "Sahih",
   "url": "https://sunnah.com/bukhari:3554"
+},
+
+{
+  "id": 33,
+  "narrator": "Hazrat Abu Hurairah رضي الله عنه se riwayat hai:",
+  "arabic": "إِذَا مَاتَ الْإِنْسَانُ انْقَطَعَ عَنْهُ عَمَلُهُ إِلَّا مِنْ ثَلَاثَةٍ إِلَّا مِنْ صَدَقَةٍ جَارِيَةٍ أَوْ عِلْمٍ يُنْتَفَعُ بِهِ أَوْ وَلَدٍ صَالِحٍ يَدْعُو لَهُ",
+  "english": "When a person dies, his deeds come to an end except for three: ongoing charity, knowledge that benefits others, or a righteous child who prays for him.",
+  "romanUrdu": "Jab insaan wafat pa jata hai to uske aamaal ka silsila khatam ho jata hai siwaye teen cheezon ke: sadaqah jariyah, aisa ilm jisse log faida uthayein, ya nek aulaad jo uske liye dua kare.",
+  "urdu": "جب انسان وفات پا جاتا ہے تو اس کے اعمال کا سلسلہ ختم ہو جاتا ہے سوائے تین چیزوں کے: صدقہ جاریہ، ایسا علم جس سے لوگ فائدہ اٹھائیں، یا نیک اولاد جو اس کے لیے دعا کرے۔",
+  "source": "Sahih Muslim 1631",
+  "grade": "Sahih",
+  "url": "https://sunnah.com/muslim:1631"
+},
+{
+  "id": 34,
+  "narrator": "Hazrat Abu Masud Al-Ansari رضي الله عنه se riwayat hai:",
+  "arabic": "مَنْ دَلَّ عَلَى خَيْرٍ فَلَهُ مِثْلُ أَجْرِ فَاعِلِهِ",
+  "english": "Whoever guides someone towards a good deed will receive a reward similar to the reward of the person who performs it.",
+  "romanUrdu": "Jo shakhs kisi ko neki ka rasta bataye, uske liye bhi utna hi ajr hai jitna us neki ko karne wale ke liye hai.",
+  "urdu": "جو شخص کسی کو نیکی کا راستہ بتائے، اس کے لیے بھی اتنا ہی اجر ہے جتنا اس نیکی کو کرنے والے کے لیے ہے۔",
+  "source": "Sahih Muslim 1893a",
+  "grade": "Sahih",
+  "url": "https://sunnah.com/muslim:1893a"
+},
+{
+  "id": 35,
+  "narrator": "Hazrat Abdullah ibn Masud رضي الله عنه se riwayat hai:",
+  "arabic": "إِنَّ الصِّدْقَ يَهْدِي إِلَى الْبِرِّ وَإِنَّ الْبِرَّ يَهْدِي إِلَى الْجَنَّةِ وَإِنَّ الرَّجُلَ لَيَصْدُقُ حَتَّى يَكُونَ صِدِّيقًا وَإِنَّ الْكَذِبَ يَهْدِي إِلَى الْفُجُورِ وَإِنَّ الْفُجُورَ يَهْدِي إِلَى النَّارِ",
+  "english": "Truthfulness leads to righteousness, and righteousness leads to Paradise. A person continues to speak the truth until he is recorded as a truthful person. Lying leads to wickedness, and wickedness leads to the Fire.",
+  "romanUrdu": "Sachai neki ki taraf le jati hai aur neki Jannat ki taraf le jati hai. Aadmi lagataar sach bolta rehta hai yahan tak ke Allah ke yahan sachcha likh diya jata hai. Aur jhoot burai ki taraf le jata hai aur burai Jahannam ki taraf le jati hai.",
+  "urdu": "سچائی نیکی کی طرف لے جاتی ہے اور نیکی جنت کی طرف لے جاتی ہے۔ آدمی مسلسل سچ بولتا رہتا ہے یہاں تک کہ اللہ کے ہاں سچا لکھ دیا جاتا ہے۔ اور جھوٹ برائی کی طرف لے جاتا ہے اور برائی جہنم کی طرف لے جاتی ہے۔",
+  "source": "Sahih al-Bukhari 6094",
+  "grade": "Sahih",
+  "url": "https://sunnah.com/bukhari:6094"
+},
+{
+  "id": 36,
+  "narrator": "Hazrat Tamim Ad-Dari رضي الله عنه se riwayat hai:",
+  "arabic": "الدِّينُ النَّصِيحَةُ قُلْنَا لِمَنْ قَالَ لِلَّهِ وَلِكِتَابِهِ وَلِرَسُولِهِ وَلِأَئِمَّةِ الْمُسْلِمِينَ وَعَامَّتِهِمْ",
+  "english": "The religion is sincere advice. We asked: To whom? He replied: To Allah, His Book, His Messenger, the leaders of the Muslims, and their common people.",
+  "romanUrdu": "Deen khair-khwahi ka naam hai. Humne arz kiya: Kis ke liye? Aap ﷺ ne farmaya: Allah ke liye, Uski Kitab ke liye, Uske Rasool ke liye, Musalmanon ke rehnumaon ke liye aur tamam Musalmanon ke liye.",
+  "urdu": "دین خیر خواہی کا نام ہے۔ ہم نے عرض کیا: کس کے لیے؟ آپ ﷺ نے فرمایا: اللہ کے لیے، اس کی کتاب کے لیے، اس کے رسول کے لیے، مسلمانوں کے رہنماؤں کے لیے اور تمام مسلمانوں کے لیے۔",
+  "source": "Sahih Muslim 55a",
+  "grade": "Sahih",
+  "url": "https://sunnah.com/muslim:55"
 }
+
 ];
