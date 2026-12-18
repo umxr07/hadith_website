@@ -490,7 +490,52 @@ const hadiths = [
     source: "Jami at-Tirmidhi 2002",
     grade: "Hasan Sahih",
     url: "https://sunnah.com/tirmidhi:2002"
-  }
+  },
+  {
+  id: 41,
+  narrator: "Hazrat Abu Ayyub Al-Ansari رضي الله عنه se riwayat hai:",
+  arabic: "تَعْبُدُ اللَّهَ وَلَا تُشْرِكُ بِهِ شَيْئًا وَتُقِيمُ الصَّلَاةَ وَتُؤْتِي الزَّكَاةَ وَتَصِلُ الرَّحِمَ",
+  english: "Worship Allah and do not associate anything with Him, establish prayer, give Zakat, and maintain the ties of kinship.",
+  romanUrdu: "Allah ki ibadat karo aur Uske saath kisi ko shareek na karo, namaz qayam karo, zakat do aur rishtedari ke taalluqaat joro.",
+  urdu: "اللہ کی عبادت کرو اور اس کے ساتھ کسی کو شریک نہ کرو، نماز قائم کرو، زکوٰۃ ادا کرو اور رشتہ داروں کے ساتھ تعلقات جوڑو۔",
+  source: "Sahih Muslim 14a",
+  grade: "Sahih",
+  url: "https://sunnah.com/muslim:14a"
+},
+{
+  id: 42,
+  narrator: "Hazrat Abu Shuraih Al-Ka'bi رضي الله عنه se riwayat hai:",
+  arabic: "مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيُكْرِمْ ضَيْفَهُ جَائِزَتُهُ يَوْمٌ وَلَيْلَةٌ وَالضِّيَافَةُ ثَلَاثَةُ أَيَّامٍ",
+  english: "Whoever believes in Allah and the Last Day should honor his guest. His special hospitality is for a day and a night, and hospitality in general is for three days.",
+  romanUrdu: "Jo Allah aur Aakhirat ke din par iman rakhta hai, use chahiye ke apne mehmaan ki izzat kare. Khaas mehmaan-nawazi ek din aur ek raat hai aur aam mehmaan-nawazi teen din hai.",
+  urdu: "جو اللہ اور آخرت کے دن پر ایمان رکھتا ہے اسے چاہیے کہ اپنے مہمان کی عزت کرے۔ خاص مہمان نوازی ایک دن اور ایک رات ہے اور عام مہمان نوازی تین دن ہے۔",
+  source: "Sahih al-Bukhari 6135",
+  grade: "Sahih",
+  url: "https://sunnah.com/bukhari:6135"
+},
+{
+  id: 43,
+  narrator: "Hazrat Abdullah bin Amr رضي الله عنه se riwayat hai:",
+  arabic: "لَيْسَ الْوَاصِلُ بِالْمُكَافِئِ وَلَكِنِ الْوَاصِلُ الَّذِي إِذَا قُطِعَتْ رَحِمُهُ وَصَلَهَا",
+  english: "The one who truly maintains family ties is not the one who merely returns kindness, but the one who continues to maintain ties even when his relatives cut them off.",
+  romanUrdu: "Asal rishtedari jorne wala woh nahi jo sirf badle mein rishta nibhaye, balki woh hai jo rishtedaaron ke rishta todne ke bawajood unse rishta jore rakhe.",
+  urdu: "اصل صلہ رحمی کرنے والا وہ نہیں جو صرف بدلے میں رشتہ نبھائے، بلکہ وہ ہے جو رشتہ داروں کے تعلق توڑنے کے باوجود ان سے تعلق جوڑے رکھے۔",
+  source: "Sahih al-Bukhari 5991",
+  grade: "Sahih",
+  url: "https://sunnah.com/bukhari:5991"
+},
+{
+  id: 44,
+  narrator: "Hazrat Abu Hurairah رضي الله عنه se riwayat hai:",
+  arabic: "كَلِمَتَانِ خَفِيفَتَانِ عَلَى اللِّسَانِ ثَقِيلَتَانِ فِي الْمِيزَانِ حَبِيبَتَانِ إِلَى الرَّحْمَنِ سُبْحَانَ اللَّهِ الْعَظِيمِ سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
+  english: "There are two words that are light on the tongue, heavy on the scales, and beloved to the Most Merciful: SubhanAllahi Al-Azeem and SubhanAllahi wa bihamdihi.",
+  romanUrdu: "Do kalime aise hain jo zubaan par halke, Meezan mein bhaari aur Rahman ko bahut pasand hain: SubhanAllahi Al-Azeem aur SubhanAllahi wa bihamdihi.",
+  urdu: "دو کلمے ایسے ہیں جو زبان پر ہلکے، میزان میں بھاری اور رحمان کو بہت محبوب ہیں: سبحان اللہ العظیم اور سبحان اللہ وبحمدہ۔",
+  source: "Sahih al-Bukhari 6406",
+  grade: "Sahih",
+  url: "https://sunnah.com/bukhari:6406"
+},
+ 
 
 
 ];
