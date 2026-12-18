@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#254832" />
+  <title>100 Hadith | The Prophetic Collection</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=DM+Sans:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#" aria-label="The Prophetic Collection home">
+        <span class="brand-mark">۞</span>
+        <span><strong>THE PROPHETIC COLLECTION</strong><small>100 AHADITH</small></span>
+      </a>
+      <span class="header-note">A collection of authentic narrations</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <p class="eyebrow">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+      <p class="intro-copy">Read, reflect and learn from the sayings of Rasulullah ﷺ.</p>
+    </section>
+
+    <section class="toolbar" aria-label="Language settings">
+      <div>
+        <h2>Display languages</h2>
+        <p>Choose the translations you want to read.</p>
+      </div>
+      <div class="language-options">
+        <label class="language-toggle"><input type="checkbox" value="romanUrdu" checked><span>Roman Urdu</span></label>
+        <label class="language-toggle"><input type="checkbox" value="arabic"><span>العربية</span></label>
+        <label class="language-toggle"><input type="checkbox" value="english"><span>English</span></label>
+        <label class="language-toggle"><input type="checkbox" value="urdu"><span>اردو</span></label>
+      </div>
+    </section>
+
+    <div class="results-heading">
+      <div><span class="eyebrow">THE COLLECTION</span><h2>Selected Hadith</h2></div>
+      <span id="page-count" class="page-count">Page 1 of 10</span>
+    </div>
+
+    <section id="hadith-list" class="hadith-list" aria-live="polite"></section>
+
+    <nav class="pagination" aria-label="Hadith pages">
+      <button id="previous" class="page-button secondary" disabled>← Previous</button>
+      <div id="page-numbers" class="page-numbers"></div>
+      <button id="next" class="page-button primary">Next →</button>
+    </nav>
+
+    <p class="source-note">
+      Hadith wording, narrator attribution, numbering and grading should be checked against the cited edition before publication.
+      Translations are meanings, not replacements for the Arabic text.
+    </p>
+  </main>
+
+  <footer><span>۞</span> May Allah grant us beneficial knowledge. <span>۞</span></footer>
+  <script src="hadiths.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
