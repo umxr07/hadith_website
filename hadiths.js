@@ -492,50 +492,93 @@ const hadiths = [
     url: "https://sunnah.com/tirmidhi:2002"
   },
   {
-  id: 41,
-  narrator: "Hazrat Abu Ayyub Al-Ansari رضي الله عنه se riwayat hai:",
-  arabic: "تَعْبُدُ اللَّهَ وَلَا تُشْرِكُ بِهِ شَيْئًا وَتُقِيمُ الصَّلَاةَ وَتُؤْتِي الزَّكَاةَ وَتَصِلُ الرَّحِمَ",
-  english: "Worship Allah and do not associate anything with Him, establish prayer, give Zakat, and maintain the ties of kinship.",
-  romanUrdu: "Allah ki ibadat karo aur Uske saath kisi ko shareek na karo, namaz qayam karo, zakat do aur rishtedari ke taalluqaat joro.",
-  urdu: "اللہ کی عبادت کرو اور اس کے ساتھ کسی کو شریک نہ کرو، نماز قائم کرو، زکوٰۃ ادا کرو اور رشتہ داروں کے ساتھ تعلقات جوڑو۔",
-  source: "Sahih Muslim 14a",
-  grade: "Sahih",
-  url: "https://sunnah.com/muslim:14a"
-},
-{
-  id: 42,
-  narrator: "Hazrat Abu Shuraih Al-Ka'bi رضي الله عنه se riwayat hai:",
-  arabic: "مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيُكْرِمْ ضَيْفَهُ جَائِزَتُهُ يَوْمٌ وَلَيْلَةٌ وَالضِّيَافَةُ ثَلَاثَةُ أَيَّامٍ",
-  english: "Whoever believes in Allah and the Last Day should honor his guest. His special hospitality is for a day and a night, and hospitality in general is for three days.",
-  romanUrdu: "Jo Allah aur Aakhirat ke din par iman rakhta hai, use chahiye ke apne mehmaan ki izzat kare. Khaas mehmaan-nawazi ek din aur ek raat hai aur aam mehmaan-nawazi teen din hai.",
-  urdu: "جو اللہ اور آخرت کے دن پر ایمان رکھتا ہے اسے چاہیے کہ اپنے مہمان کی عزت کرے۔ خاص مہمان نوازی ایک دن اور ایک رات ہے اور عام مہمان نوازی تین دن ہے۔",
-  source: "Sahih al-Bukhari 6135",
-  grade: "Sahih",
-  url: "https://sunnah.com/bukhari:6135"
-},
-{
-  id: 43,
-  narrator: "Hazrat Abdullah bin Amr رضي الله عنه se riwayat hai:",
-  arabic: "لَيْسَ الْوَاصِلُ بِالْمُكَافِئِ وَلَكِنِ الْوَاصِلُ الَّذِي إِذَا قُطِعَتْ رَحِمُهُ وَصَلَهَا",
-  english: "The one who truly maintains family ties is not the one who merely returns kindness, but the one who continues to maintain ties even when his relatives cut them off.",
-  romanUrdu: "Asal rishtedari jorne wala woh nahi jo sirf badle mein rishta nibhaye, balki woh hai jo rishtedaaron ke rishta todne ke bawajood unse rishta jore rakhe.",
-  urdu: "اصل صلہ رحمی کرنے والا وہ نہیں جو صرف بدلے میں رشتہ نبھائے، بلکہ وہ ہے جو رشتہ داروں کے تعلق توڑنے کے باوجود ان سے تعلق جوڑے رکھے۔",
-  source: "Sahih al-Bukhari 5991",
-  grade: "Sahih",
-  url: "https://sunnah.com/bukhari:5991"
-},
-{
-  id: 44,
-  narrator: "Hazrat Abu Hurairah رضي الله عنه se riwayat hai:",
-  arabic: "كَلِمَتَانِ خَفِيفَتَانِ عَلَى اللِّسَانِ ثَقِيلَتَانِ فِي الْمِيزَانِ حَبِيبَتَانِ إِلَى الرَّحْمَنِ سُبْحَانَ اللَّهِ الْعَظِيمِ سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
-  english: "There are two words that are light on the tongue, heavy on the scales, and beloved to the Most Merciful: SubhanAllahi Al-Azeem and SubhanAllahi wa bihamdihi.",
-  romanUrdu: "Do kalime aise hain jo zubaan par halke, Meezan mein bhaari aur Rahman ko bahut pasand hain: SubhanAllahi Al-Azeem aur SubhanAllahi wa bihamdihi.",
-  urdu: "دو کلمے ایسے ہیں جو زبان پر ہلکے، میزان میں بھاری اور رحمان کو بہت محبوب ہیں: سبحان اللہ العظیم اور سبحان اللہ وبحمدہ۔",
-  source: "Sahih al-Bukhari 6406",
-  grade: "Sahih",
-  url: "https://sunnah.com/bukhari:6406"
-},
- 
+    id: 41,
+    narrator: "Hazrat Abu Ayyub Al-Ansari رضي الله عنه se riwayat hai:",
+    arabic: "تَعْبُدُ اللَّهَ وَلَا تُشْرِكُ بِهِ شَيْئًا وَتُقِيمُ الصَّلَاةَ وَتُؤْتِي الزَّكَاةَ وَتَصِلُ الرَّحِمَ",
+    english: "Worship Allah and do not associate anything with Him, establish prayer, give Zakat, and maintain the ties of kinship.",
+    romanUrdu: "Allah ki ibadat karo aur Uske saath kisi ko shareek na karo, namaz qayam karo, zakat do aur rishtedari ke taalluqaat joro.",
+    urdu: "اللہ کی عبادت کرو اور اس کے ساتھ کسی کو شریک نہ کرو، نماز قائم کرو، زکوٰۃ ادا کرو اور رشتہ داروں کے ساتھ تعلقات جوڑو۔",
+    source: "Sahih Muslim 14a",
+    grade: "Sahih",
+    url: "https://sunnah.com/muslim:14a"
+  },
+  {
+    id: 42,
+    narrator: "Hazrat Abu Shuraih Al-Ka'bi رضي الله عنه se riwayat hai:",
+    arabic: "مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيُكْرِمْ ضَيْفَهُ جَائِزَتُهُ يَوْمٌ وَلَيْلَةٌ وَالضِّيَافَةُ ثَلَاثَةُ أَيَّامٍ",
+    english: "Whoever believes in Allah and the Last Day should honor his guest. His special hospitality is for a day and a night, and hospitality in general is for three days.",
+    romanUrdu: "Jo Allah aur Aakhirat ke din par iman rakhta hai, use chahiye ke apne mehmaan ki izzat kare. Khaas mehmaan-nawazi ek din aur ek raat hai aur aam mehmaan-nawazi teen din hai.",
+    urdu: "جو اللہ اور آخرت کے دن پر ایمان رکھتا ہے اسے چاہیے کہ اپنے مہمان کی عزت کرے۔ خاص مہمان نوازی ایک دن اور ایک رات ہے اور عام مہمان نوازی تین دن ہے۔",
+    source: "Sahih al-Bukhari 6135",
+    grade: "Sahih",
+    url: "https://sunnah.com/bukhari:6135"
+  },
+  {
+    id: 43,
+    narrator: "Hazrat Abdullah bin Amr رضي الله عنه se riwayat hai:",
+    arabic: "لَيْسَ الْوَاصِلُ بِالْمُكَافِئِ وَلَكِنِ الْوَاصِلُ الَّذِي إِذَا قُطِعَتْ رَحِمُهُ وَصَلَهَا",
+    english: "The one who truly maintains family ties is not the one who merely returns kindness, but the one who continues to maintain ties even when his relatives cut them off.",
+    romanUrdu: "Asal rishtedari jorne wala woh nahi jo sirf badle mein rishta nibhaye, balki woh hai jo rishtedaaron ke rishta todne ke bawajood unse rishta jore rakhe.",
+    urdu: "اصل صلہ رحمی کرنے والا وہ نہیں جو صرف بدلے میں رشتہ نبھائے، بلکہ وہ ہے جو رشتہ داروں کے تعلق توڑنے کے باوجود ان سے تعلق جوڑے رکھے۔",
+    source: "Sahih al-Bukhari 5991",
+    grade: "Sahih",
+    url: "https://sunnah.com/bukhari:5991"
+  },
+  {
+    id: 44,
+    narrator: "Hazrat Abu Hurairah رضي الله عنه se riwayat hai:",
+    arabic: "كَلِمَتَانِ خَفِيفَتَانِ عَلَى اللِّسَانِ ثَقِيلَتَانِ فِي الْمِيزَانِ حَبِيبَتَانِ إِلَى الرَّحْمَنِ سُبْحَانَ اللَّهِ الْعَظِيمِ سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
+    english: "There are two words that are light on the tongue, heavy on the scales, and beloved to the Most Merciful: SubhanAllahi Al-Azeem and SubhanAllahi wa bihamdihi.",
+    romanUrdu: "Do kalime aise hain jo zubaan par halke, Meezan mein bhaari aur Rahman ko bahut pasand hain: SubhanAllahi Al-Azeem aur SubhanAllahi wa bihamdihi.",
+    urdu: "دو کلمے ایسے ہیں جو زبان پر ہلکے، میزان میں بھاری اور رحمان کو بہت محبوب ہیں: سبحان اللہ العظیم اور سبحان اللہ وبحمدہ۔",
+    source: "Sahih al-Bukhari 6406",
+    grade: "Sahih",
+    url: "https://sunnah.com/bukhari:6406"
+  },
+  {
+    id: 45,
+    narrator: "Hazrat Abu Musa Al-Ash'ari رضي الله عنه se riwayat hai:",
+    arabic: "الْمُؤْمِنُ لِلْمُؤْمِنِ كَالْبُنْيَانِ يَشُدُّ بَعْضُهُ بَعْضًا وَشَبَّكَ بَيْنَ أَصَابِعِهِ",
+    english: "A believer is like a building for another believer; each part strengthens the other. Then the Prophet ﷺ interlaced his fingers.",
+    romanUrdu: "Ek momin doosre momin ke liye imarat ki tarah hai, jiska ek hissa doosre hisse ko mazboot karta hai. Phir Nabi ﷺ ne apni ungliyon ko ek doosre mein daala.",
+    urdu: "ایک مومن دوسرے مومن کے لیے عمارت کی طرح ہے جس کا ایک حصہ دوسرے حصے کو مضبوط کرتا ہے۔ پھر نبی ﷺ نے اپنی انگلیوں کو ایک دوسرے میں داخل کیا۔",
+    source: "Sahih al-Bukhari 481",
+    grade: "Sahih",
+    url: "https://sunnah.com/bukhari:481"
+  },
+  {
+    id: 46,
+    narrator: "Hazrat Abu Hurairah رضي الله عنه se riwayat hai:",
+    arabic: "مَا نَقَصَتْ صَدَقَةٌ مِنْ مَالٍ وَمَا زَادَ اللَّهُ عَبْدًا بِعَفْوٍ إِلَّا عِزًّا وَمَا تَوَاضَعَ أَحَدٌ لِلَّهِ إِلَّا رَفَعَهُ اللَّهُ",
+    english: "Charity does not decrease wealth. Whoever forgives others, Allah increases his honor. And whoever humbles himself for Allah, Allah raises his status.",
+    romanUrdu: "Sadqa dene se maal kam nahi hota. Jo shakhs maaf karta hai, Allah uski izzat badha deta hai. Aur jo Allah ke liye aajizi ikhtiyar karta hai, Allah uska martaba buland kar deta hai.",
+    urdu: "صدقہ دینے سے مال کم نہیں ہوتا۔ جو شخص معاف کرتا ہے اللہ اس کی عزت بڑھا دیتا ہے۔ اور جو اللہ کے لیے عاجزی اختیار کرتا ہے اللہ اس کا مرتبہ بلند کر دیتا ہے۔",
+    source: "Sahih Muslim 2588",
+    grade: "Sahih",
+    url: "https://sunnah.com/muslim:2588"
+  },
+  {
+    id: 47,
+    narrator: "Hazrat Abu Darda رضي الله عنه se riwayat hai:",
+    arabic: "مَا مِنْ شَيْءٍ يُوضَعُ فِي الْمِيزَانِ أَثْقَلَ مِنْ حُسْنِ الْخُلُقِ وَإِنَّ صَاحِبَ حُسْنِ الْخُلُقِ لَيَبْلُغُ بِهِ دَرَجَةَ صَاحِبِ الصَّوْمِ وَالصَّلَاةِ",
+    english: "Nothing is heavier on the Scale than good character. A person with good character can reach the rank of one who regularly fasts and prays.",
+    romanUrdu: "Qayamat ke Meezan mein achhe akhlaaq se zyada bhaari koi cheez nahi hogi. Achhe akhlaaq wala shakhs apne akhlaaq ki wajah se rozay aur namaz mein mashghool rehne wale ka darja paa sakta hai.",
+    urdu: "قیامت کے میزان میں اچھے اخلاق سے زیادہ بھاری کوئی چیز نہیں ہوگی۔ اچھے اخلاق والا شخص اپنے اخلاق کی وجہ سے روزے اور نماز میں مشغول رہنے والے کا درجہ پا سکتا ہے۔",
+    source: "Jami at-Tirmidhi 2003",
+    grade: "Hasan (Darussalam)",
+    url: "https://sunnah.com/tirmidhi:2003"
+  },
+  {
+    id: 48,
+    narrator: "Hazrat Abu Hurairah رضي الله عنه se riwayat hai:",
+    arabic: "وَمَا تَقَرَّبَ إِلَيَّ عَبْدِي بِشَيْءٍ أَحَبَّ إِلَيَّ مِمَّا افْتَرَضْتُ عَلَيْهِ وَلَا يَزَالُ عَبْدِي يَتَقَرَّبُ إِلَيَّ بِالنَّوَافِلِ حَتَّى أُحِبَّهُ",
+    english: "Allah says: My servant does not draw near to Me with anything more beloved to Me than what I have made obligatory upon him. My servant continues to draw near to Me through voluntary deeds until I love him.",
+    romanUrdu: "Allah Ta'ala farmata hai: Mera banda jin cheezon ke zariye Mera qurb hasil karta hai unmein mujhe sabse zyada pasand woh hain jo Maine us par farz ki hain. Aur Mera banda nawafil ke zariye bhi Mera qurb hasil karta rehta hai yahan tak ke Main usse muhabbat karne lagta hoon.",
+    urdu: "اللہ تعالیٰ فرماتا ہے: میرا بندہ جن اعمال کے ذریعے میرا قرب حاصل کرتا ہے ان میں مجھے سب سے زیادہ محبوب وہ اعمال ہیں جو میں نے اس پر فرض کیے ہیں۔ اور میرا بندہ نوافل کے ذریعے بھی میرا قرب حاصل کرتا رہتا ہے یہاں تک کہ میں اس سے محبت کرنے لگتا ہوں۔",
+    source: "Sahih al-Bukhari 6502",
+    grade: "Sahih",
+    url: "https://sunnah.com/bukhari:6502"
+  },
 
 
 ];
