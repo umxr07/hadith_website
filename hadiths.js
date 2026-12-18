@@ -267,183 +267,230 @@ const hadiths = [
     "url": "https://sunnah.com/adab:473"
   },
   {
-  "id": 25,
-  "narrator": "Aishah رضي الله عنها se riwayat hai",
-  "arabic": "خَيْرُكُمْ خَيْرُكُمْ لِأَهْلِهِ وَأَنَا خَيْرُكُمْ لِأَهْلِي",
-  "english": "The Messenger of Allah ﷺ said: The best of you are those who are best to their families, and I am the best of you to my family.",
-  "romanUrdu": "Rasulullah ﷺ ne farmaya: Tum mein sabse behtar woh hai jo apne ghar walon ke liye sabse behtar ho. Aur main apne ghar walon ke liye tum sabse zyada behtar hoon.",
-  "urdu": "رسول اللہ ﷺ نے فرمایا: تم میں سب سے بہتر وہ ہے جو اپنے گھر والوں کے لیے سب سے بہتر ہو۔ اور میں اپنے گھر والوں کے لیے تم سب سے زیادہ بہتر ہوں۔",
-  "source": "Jami at-Tirmidhi 3895",
-  "grade": "Hasan Sahih",
-  "url": "https://sunnah.com/tirmidhi:3895"
-},
-{
-  "id": 26,
-  "narrator": "Abu Dharr رضي الله عنه and Mu'adh bin Jabal رضي الله عنه se riwayat hai",
-  "arabic": "اتَّقِ اللَّهَ حَيْثُمَا كُنْتَ، وَأَتْبِعِ السَّيِّئَةَ الْحَسَنَةَ تَمْحُهَا، وَخَالِقِ النَّاسَ بِخُلُقٍ حَسَنٍ",
-  "english": "The Messenger of Allah ﷺ said: Fear Allah wherever you are. Follow a bad deed with a good deed, and it will erase it. And treat people with good manners.",
-  "romanUrdu": "Rasulullah ﷺ ne farmaya: Tum jahan bhi ho Allah se darte raho. Agar tumse koi burai ho jaye to uske baad neki karo, woh neki us burai ko mita degi. Aur logon ke saath achhe akhlaq se pesh aao.",
-  "urdu": "رسول اللہ ﷺ نے فرمایا: تم جہاں بھی ہو اللہ سے ڈرتے رہو۔ اگر تم سے کوئی برائی ہو جائے تو اس کے بعد نیکی کرو، وہ نیکی اس برائی کو مٹا دے گی۔ اور لوگوں کے ساتھ اچھے اخلاق سے پیش آؤ۔",
-  "source": "Jami at-Tirmidhi 1987",
-  "grade": "Hasan",
-  "url": "https://sunnah.com/tirmidhi:1987"
-},
-{
-  "id": 27,
-  "narrator": "Abu Hurairah رضي الله عنه se riwayat hai",
-  "arabic": "مَنْ سَلَكَ طَرِيقًا يَطْلُبُ فِيهِ عِلْمًا سَهَّلَ اللَّهُ لَهُ بِهِ طَرِيقًا إِلَى الْجَنَّةِ، وَمَنْ أَبْطَأَ بِهِ عَمَلُهُ لَمْ يُسْرِعْ بِهِ نَسَبُهُ",
-  "english": "The Messenger of Allah ﷺ said: Whoever follows a path seeking knowledge, Allah will make a path to Paradise easy for him. And whoever is held back by his deeds, his lineage will not make him advance.",
-  "romanUrdu": "Rasulullah ﷺ ne farmaya: Jo shakhs ilm hasil karne ke liye kisi raaste par chalta hai, Allah uske liye Jannat ka raasta aasaan farma deta hai. Aur jiske aamaal use peeche kar dein, uska khandaan use aage nahi badha sakta.",
-  "urdu": "رسول اللہ ﷺ نے فرمایا: جو شخص علم حاصل کرنے کے لیے کسی راستے پر چلتا ہے، اللہ اس کے لیے جنت کا راستہ آسان فرما دیتا ہے۔ اور جس کے اعمال اسے پیچھے کر دیں، اس کا خاندان اسے آگے نہیں بڑھا سکتا۔",
-  "source": "Sunan Abi Dawud 3643",
-  "grade": "Sahih (Al-Albani)",
-  "url": "https://sunnah.com/abudawud:3643"
-},
-{
-  "id": 28,
-  "narrator": "Uthman bin Affan رضي الله عنه se riwayat hai",
-  "arabic": "خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ",
-  "english": "The Messenger of Allah ﷺ said: The best among you are those who learn the Quran and teach it.",
-  "romanUrdu": "Rasulullah ﷺ ne farmaya: Tum mein sabse behtar woh log hain jo Quran seekhte hain aur doosron ko sikhate hain.",
-  "urdu": "رسول اللہ ﷺ نے فرمایا: تم میں سب سے بہتر وہ لوگ ہیں جو قرآن سیکھتے ہیں اور دوسروں کو سکھاتے ہیں۔",
-  "source": "Sahih al-Bukhari 5027",
-  "grade": "Sahih",
-  "url": "https://sunnah.com/bukhari:5027"
-},
-{
-  "id": 29,
-  "narrator": "Abdullah bin Amr رضي الله عنهما se riwayat hai:",
-  "arabic": "إِنَّ مِنْ خِيَارِكُمْ أَحْسَنَكُمْ أَخْلَاقًا",
-  "english": "The Messenger of Allah ﷺ said: The best among you are those who have the best manners and character.",
-  "romanUrdu": "Abdullah bin Amr رضي الله عنهما se riwayat hai ke Rasulullah ﷺ farmaya karte the: Tum mein behtareen woh log hain jinke akhlaq sabse achhe hain.",
-  "urdu": "عبداللہ بن عمرو رضي الله عنهما سے روایت ہے کہ رسول اللہ ﷺ فرمایا کرتے تھے: تم میں بہترین وہ لوگ ہیں جن کے اخلاق سب سے اچھے ہیں۔",
-  "source": "Sahih al-Bukhari 6035",
-  "grade": "Sahih",
-  "url": "https://sunnah.com/bukhari:6035"
-},
-{
-  "id": 30,
-  "narrator": "Abu Saeed al-Khudri رضي الله عنه se riwayat hai:",
-  "arabic": "وَمَنْ يَتَصَبَّرْ يُصَبِّرْهُ اللَّهُ، وَمَا أُعْطِيَ أَحَدٌ عَطَاءً خَيْرًا وَأَوْسَعَ مِنَ الصَّبْرِ",
-  "english": "The Messenger of Allah ﷺ said: Whoever strives to be patient, Allah will grant him patience. No one has been given a gift better and more abundant than patience.",
-  "romanUrdu": "Abu Saeed al-Khudri رضي الله عنه se riwayat hai ke Rasulullah ﷺ ne farmaya: Jo shakhs sabr karne ki koshish karta hai, Allah use sabr ata farmata hai. Kisi insaan ko sabr se behtar aur zyada wasee koi nemat nahi di gayi.",
-  "urdu": "ابو سعید خدری رضي الله عنه سے روایت ہے کہ رسول اللہ ﷺ نے فرمایا: جو شخص صبر کرنے کی کوشش کرتا ہے، اللہ اسے صبر عطا فرماتا ہے۔ کسی انسان کو صبر سے بہتر اور زیادہ وسیع کوئی نعمت نہیں دی گئی۔",
-  "source": "Sahih al-Bukhari 1469",
-  "grade": "Sahih",
-  "url": "https://sunnah.com/bukhari:1469"
-},
-{
-  "id": 31,
-  "narrator": "Abu Musa al-Ashari رضي الله عنه se riwayat hai:",
-  "arabic": "لَيْسَ أَحَدٌ أَوْ لَيْسَ شَيْءٌ أَصْبَرَ عَلَى أَذًى سَمِعَهُ مِنَ اللَّهِ، إِنَّهُمْ لَيَدْعُونَ لَهُ وَلَدًا، ثُمَّ يُعَافِيهِمْ وَيَرْزُقُهُمْ",
-  "english": "The Prophet ﷺ said: No one is more patient than Allah against the harmful things He hears. People attribute a child to Him, yet He continues to grant them well-being and provide for them.",
-  "romanUrdu": "Abu Musa al-Ashari رضي الله عنه se riwayat hai ke Nabi ﷺ ne farmaya: Allah se zyada sabr karne wala koi nahi, jabke Woh logon ki takleef-deh baatein sunta hai. Log Uske liye aulaad ka daawa karte hain, phir bhi Woh unhein sehat aur rizq ata farmata hai.",
-  "urdu": "ابو موسیٰ اشعری رضي الله عنه سے روایت ہے کہ نبی ﷺ نے فرمایا: اللہ سے زیادہ صبر کرنے والا کوئی نہیں، حالانکہ وہ لوگوں کی تکلیف دہ باتیں سنتا ہے۔ لوگ اس کے لیے اولاد کا دعویٰ کرتے ہیں، پھر بھی وہ انہیں صحت اور رزق عطا فرماتا ہے۔",
-  "source": "Sahih al-Bukhari 6099",
-  "grade": "Sahih",
-  "url": "https://sunnah.com/bukhari:6099"
-},
-{
-  "id": 32,
-  "narrator": "Ibn Abbas رضي الله عنهما se riwayat hai:",
-  "arabic": "كَانَ النَّبِيُّ صلى الله عليه وسلم أَجْوَدَ النَّاسِ، وَأَجْوَدُ مَا يَكُونُ فِي رَمَضَانَ حِينَ يَلْقَاهُ جِبْرِيلُ، وَكَانَ جِبْرِيلُ يَلْقَاهُ فِي كُلِّ لَيْلَةٍ مِنْ رَمَضَانَ فَيُدَارِسُهُ الْقُرْآنَ، فَلَرَسُولُ اللَّهِ صلى الله عليه وسلم أَجْوَدُ بِالْخَيْرِ مِنَ الرِّيحِ الْمُرْسَلَةِ",
-  "english": "Ibn Abbas reported: The Prophet ﷺ was the most generous of all people, and he was even more generous during Ramadan when Jibril met him. Jibril would meet him every night of Ramadan and review the Quran with him. The Messenger of Allah ﷺ was more generous in doing good than the fast blowing wind.",
-  "romanUrdu": "Ibn Abbas رضي الله عنهما se riwayat hai: Nabi ﷺ sab logon se zyada sakhi the. Ramadan mein jab Jibril عليه السلام Aap ﷺ se milte to Aap ﷺ aur bhi zyada sakhi ho jaate. Jibril عليه السلام Ramadan ki har raat Aap ﷺ se milte aur Quran ka daur karte. Aap ﷺ neki karne mein tez chalne wali hawa se bhi zyada sakhi the.",
-  "urdu": "ابن عباس رضي الله عنهما سے روایت ہے: نبی ﷺ تمام لوگوں سے زیادہ سخی تھے۔ رمضان میں جب جبریل عليه السلام آپ ﷺ سے ملتے تو آپ ﷺ اور بھی زیادہ سخی ہو جاتے۔ جبریل عليه السلام رمضان کی ہر رات آپ ﷺ سے ملتے اور قرآن کا دور کرتے۔ آپ ﷺ نیکی کرنے میں تیز چلنے والی ہوا سے بھی زیادہ سخی تھے۔",
-  "source": "Sahih al-Bukhari 3554",
-  "grade": "Sahih",
-  "url": "https://sunnah.com/bukhari:3554"
-},
+    "id": 25,
+    "narrator": "Aishah رضي الله عنها se riwayat hai",
+    "arabic": "خَيْرُكُمْ خَيْرُكُمْ لِأَهْلِهِ وَأَنَا خَيْرُكُمْ لِأَهْلِي",
+    "english": "The Messenger of Allah ﷺ said: The best of you are those who are best to their families, and I am the best of you to my family.",
+    "romanUrdu": "Rasulullah ﷺ ne farmaya: Tum mein sabse behtar woh hai jo apne ghar walon ke liye sabse behtar ho. Aur main apne ghar walon ke liye tum sabse zyada behtar hoon.",
+    "urdu": "رسول اللہ ﷺ نے فرمایا: تم میں سب سے بہتر وہ ہے جو اپنے گھر والوں کے لیے سب سے بہتر ہو۔ اور میں اپنے گھر والوں کے لیے تم سب سے زیادہ بہتر ہوں۔",
+    "source": "Jami at-Tirmidhi 3895",
+    "grade": "Hasan Sahih",
+    "url": "https://sunnah.com/tirmidhi:3895"
+  },
+  {
+    "id": 26,
+    "narrator": "Abu Dharr رضي الله عنه and Mu'adh bin Jabal رضي الله عنه se riwayat hai",
+    "arabic": "اتَّقِ اللَّهَ حَيْثُمَا كُنْتَ، وَأَتْبِعِ السَّيِّئَةَ الْحَسَنَةَ تَمْحُهَا، وَخَالِقِ النَّاسَ بِخُلُقٍ حَسَنٍ",
+    "english": "The Messenger of Allah ﷺ said: Fear Allah wherever you are. Follow a bad deed with a good deed, and it will erase it. And treat people with good manners.",
+    "romanUrdu": "Rasulullah ﷺ ne farmaya: Tum jahan bhi ho Allah se darte raho. Agar tumse koi burai ho jaye to uske baad neki karo, woh neki us burai ko mita degi. Aur logon ke saath achhe akhlaq se pesh aao.",
+    "urdu": "رسول اللہ ﷺ نے فرمایا: تم جہاں بھی ہو اللہ سے ڈرتے رہو۔ اگر تم سے کوئی برائی ہو جائے تو اس کے بعد نیکی کرو، وہ نیکی اس برائی کو مٹا دے گی۔ اور لوگوں کے ساتھ اچھے اخلاق سے پیش آؤ۔",
+    "source": "Jami at-Tirmidhi 1987",
+    "grade": "Hasan",
+    "url": "https://sunnah.com/tirmidhi:1987"
+  },
+  {
+    "id": 27,
+    "narrator": "Abu Hurairah رضي الله عنه se riwayat hai",
+    "arabic": "مَنْ سَلَكَ طَرِيقًا يَطْلُبُ فِيهِ عِلْمًا سَهَّلَ اللَّهُ لَهُ بِهِ طَرِيقًا إِلَى الْجَنَّةِ، وَمَنْ أَبْطَأَ بِهِ عَمَلُهُ لَمْ يُسْرِعْ بِهِ نَسَبُهُ",
+    "english": "The Messenger of Allah ﷺ said: Whoever follows a path seeking knowledge, Allah will make a path to Paradise easy for him. And whoever is held back by his deeds, his lineage will not make him advance.",
+    "romanUrdu": "Rasulullah ﷺ ne farmaya: Jo shakhs ilm hasil karne ke liye kisi raaste par chalta hai, Allah uske liye Jannat ka raasta aasaan farma deta hai. Aur jiske aamaal use peeche kar dein, uska khandaan use aage nahi badha sakta.",
+    "urdu": "رسول اللہ ﷺ نے فرمایا: جو شخص علم حاصل کرنے کے لیے کسی راستے پر چلتا ہے، اللہ اس کے لیے جنت کا راستہ آسان فرما دیتا ہے۔ اور جس کے اعمال اسے پیچھے کر دیں، اس کا خاندان اسے آگے نہیں بڑھا سکتا۔",
+    "source": "Sunan Abi Dawud 3643",
+    "grade": "Sahih (Al-Albani)",
+    "url": "https://sunnah.com/abudawud:3643"
+  },
+  {
+    "id": 28,
+    "narrator": "Uthman bin Affan رضي الله عنه se riwayat hai",
+    "arabic": "خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ",
+    "english": "The Messenger of Allah ﷺ said: The best among you are those who learn the Quran and teach it.",
+    "romanUrdu": "Rasulullah ﷺ ne farmaya: Tum mein sabse behtar woh log hain jo Quran seekhte hain aur doosron ko sikhate hain.",
+    "urdu": "رسول اللہ ﷺ نے فرمایا: تم میں سب سے بہتر وہ لوگ ہیں جو قرآن سیکھتے ہیں اور دوسروں کو سکھاتے ہیں۔",
+    "source": "Sahih al-Bukhari 5027",
+    "grade": "Sahih",
+    "url": "https://sunnah.com/bukhari:5027"
+  },
+  {
+    "id": 29,
+    "narrator": "Abdullah bin Amr رضي الله عنهما se riwayat hai:",
+    "arabic": "إِنَّ مِنْ خِيَارِكُمْ أَحْسَنَكُمْ أَخْلَاقًا",
+    "english": "The Messenger of Allah ﷺ said: The best among you are those who have the best manners and character.",
+    "romanUrdu": "Abdullah bin Amr رضي الله عنهما se riwayat hai ke Rasulullah ﷺ farmaya karte the: Tum mein behtareen woh log hain jinke akhlaq sabse achhe hain.",
+    "urdu": "عبداللہ بن عمرو رضي الله عنهما سے روایت ہے کہ رسول اللہ ﷺ فرمایا کرتے تھے: تم میں بہترین وہ لوگ ہیں جن کے اخلاق سب سے اچھے ہیں۔",
+    "source": "Sahih al-Bukhari 6035",
+    "grade": "Sahih",
+    "url": "https://sunnah.com/bukhari:6035"
+  },
+  {
+    "id": 30,
+    "narrator": "Abu Saeed al-Khudri رضي الله عنه se riwayat hai:",
+    "arabic": "وَمَنْ يَتَصَبَّرْ يُصَبِّرْهُ اللَّهُ، وَمَا أُعْطِيَ أَحَدٌ عَطَاءً خَيْرًا وَأَوْسَعَ مِنَ الصَّبْرِ",
+    "english": "The Messenger of Allah ﷺ said: Whoever strives to be patient, Allah will grant him patience. No one has been given a gift better and more abundant than patience.",
+    "romanUrdu": "Abu Saeed al-Khudri رضي الله عنه se riwayat hai ke Rasulullah ﷺ ne farmaya: Jo shakhs sabr karne ki koshish karta hai, Allah use sabr ata farmata hai. Kisi insaan ko sabr se behtar aur zyada wasee koi nemat nahi di gayi.",
+    "urdu": "ابو سعید خدری رضي الله عنه سے روایت ہے کہ رسول اللہ ﷺ نے فرمایا: جو شخص صبر کرنے کی کوشش کرتا ہے، اللہ اسے صبر عطا فرماتا ہے۔ کسی انسان کو صبر سے بہتر اور زیادہ وسیع کوئی نعمت نہیں دی گئی۔",
+    "source": "Sahih al-Bukhari 1469",
+    "grade": "Sahih",
+    "url": "https://sunnah.com/bukhari:1469"
+  },
+  {
+    "id": 31,
+    "narrator": "Abu Musa al-Ashari رضي الله عنه se riwayat hai:",
+    "arabic": "لَيْسَ أَحَدٌ أَوْ لَيْسَ شَيْءٌ أَصْبَرَ عَلَى أَذًى سَمِعَهُ مِنَ اللَّهِ، إِنَّهُمْ لَيَدْعُونَ لَهُ وَلَدًا، ثُمَّ يُعَافِيهِمْ وَيَرْزُقُهُمْ",
+    "english": "The Prophet ﷺ said: No one is more patient than Allah against the harmful things He hears. People attribute a child to Him, yet He continues to grant them well-being and provide for them.",
+    "romanUrdu": "Abu Musa al-Ashari رضي الله عنه se riwayat hai ke Nabi ﷺ ne farmaya: Allah se zyada sabr karne wala koi nahi, jabke Woh logon ki takleef-deh baatein sunta hai. Log Uske liye aulaad ka daawa karte hain, phir bhi Woh unhein sehat aur rizq ata farmata hai.",
+    "urdu": "ابو موسیٰ اشعری رضي الله عنه سے روایت ہے کہ نبی ﷺ نے فرمایا: اللہ سے زیادہ صبر کرنے والا کوئی نہیں، حالانکہ وہ لوگوں کی تکلیف دہ باتیں سنتا ہے۔ لوگ اس کے لیے اولاد کا دعویٰ کرتے ہیں، پھر بھی وہ انہیں صحت اور رزق عطا فرماتا ہے۔",
+    "source": "Sahih al-Bukhari 6099",
+    "grade": "Sahih",
+    "url": "https://sunnah.com/bukhari:6099"
+  },
+  {
+    "id": 32,
+    "narrator": "Ibn Abbas رضي الله عنهما se riwayat hai:",
+    "arabic": "كَانَ النَّبِيُّ صلى الله عليه وسلم أَجْوَدَ النَّاسِ، وَأَجْوَدُ مَا يَكُونُ فِي رَمَضَانَ حِينَ يَلْقَاهُ جِبْرِيلُ، وَكَانَ جِبْرِيلُ يَلْقَاهُ فِي كُلِّ لَيْلَةٍ مِنْ رَمَضَانَ فَيُدَارِسُهُ الْقُرْآنَ، فَلَرَسُولُ اللَّهِ صلى الله عليه وسلم أَجْوَدُ بِالْخَيْرِ مِنَ الرِّيحِ الْمُرْسَلَةِ",
+    "english": "Ibn Abbas reported: The Prophet ﷺ was the most generous of all people, and he was even more generous during Ramadan when Jibril met him. Jibril would meet him every night of Ramadan and review the Quran with him. The Messenger of Allah ﷺ was more generous in doing good than the fast blowing wind.",
+    "romanUrdu": "Ibn Abbas رضي الله عنهما se riwayat hai: Nabi ﷺ sab logon se zyada sakhi the. Ramadan mein jab Jibril عليه السلام Aap ﷺ se milte to Aap ﷺ aur bhi zyada sakhi ho jaate. Jibril عليه السلام Ramadan ki har raat Aap ﷺ se milte aur Quran ka daur karte. Aap ﷺ neki karne mein tez chalne wali hawa se bhi zyada sakhi the.",
+    "urdu": "ابن عباس رضي الله عنهما سے روایت ہے: نبی ﷺ تمام لوگوں سے زیادہ سخی تھے۔ رمضان میں جب جبریل عليه السلام آپ ﷺ سے ملتے تو آپ ﷺ اور بھی زیادہ سخی ہو جاتے۔ جبریل عليه السلام رمضان کی ہر رات آپ ﷺ سے ملتے اور قرآن کا دور کرتے۔ آپ ﷺ نیکی کرنے میں تیز چلنے والی ہوا سے بھی زیادہ سخی تھے۔",
+    "source": "Sahih al-Bukhari 3554",
+    "grade": "Sahih",
+    "url": "https://sunnah.com/bukhari:3554"
+  },
 
-{
-  "id": 33,
-  "narrator": "Hazrat Abu Hurairah رضي الله عنه se riwayat hai:",
-  "arabic": "إِذَا مَاتَ الْإِنْسَانُ انْقَطَعَ عَنْهُ عَمَلُهُ إِلَّا مِنْ ثَلَاثَةٍ إِلَّا مِنْ صَدَقَةٍ جَارِيَةٍ أَوْ عِلْمٍ يُنْتَفَعُ بِهِ أَوْ وَلَدٍ صَالِحٍ يَدْعُو لَهُ",
-  "english": "When a person dies, his deeds come to an end except for three: ongoing charity, knowledge that benefits others, or a righteous child who prays for him.",
-  "romanUrdu": "Jab insaan wafat pa jata hai to uske aamaal ka silsila khatam ho jata hai siwaye teen cheezon ke: sadaqah jariyah, aisa ilm jisse log faida uthayein, ya nek aulaad jo uske liye dua kare.",
-  "urdu": "جب انسان وفات پا جاتا ہے تو اس کے اعمال کا سلسلہ ختم ہو جاتا ہے سوائے تین چیزوں کے: صدقہ جاریہ، ایسا علم جس سے لوگ فائدہ اٹھائیں، یا نیک اولاد جو اس کے لیے دعا کرے۔",
-  "source": "Sahih Muslim 1631",
-  "grade": "Sahih",
-  "url": "https://sunnah.com/muslim:1631"
-},
-{
-  "id": 34,
-  "narrator": "Hazrat Abu Masud Al-Ansari رضي الله عنه se riwayat hai:",
-  "arabic": "مَنْ دَلَّ عَلَى خَيْرٍ فَلَهُ مِثْلُ أَجْرِ فَاعِلِهِ",
-  "english": "Whoever guides someone towards a good deed will receive a reward similar to the reward of the person who performs it.",
-  "romanUrdu": "Jo shakhs kisi ko neki ka rasta bataye, uske liye bhi utna hi ajr hai jitna us neki ko karne wale ke liye hai.",
-  "urdu": "جو شخص کسی کو نیکی کا راستہ بتائے، اس کے لیے بھی اتنا ہی اجر ہے جتنا اس نیکی کو کرنے والے کے لیے ہے۔",
-  "source": "Sahih Muslim 1893a",
-  "grade": "Sahih",
-  "url": "https://sunnah.com/muslim:1893a"
-},
-{
-  "id": 35,
-  "narrator": "Hazrat Abdullah ibn Masud رضي الله عنه se riwayat hai:",
-  "arabic": "إِنَّ الصِّدْقَ يَهْدِي إِلَى الْبِرِّ وَإِنَّ الْبِرَّ يَهْدِي إِلَى الْجَنَّةِ وَإِنَّ الرَّجُلَ لَيَصْدُقُ حَتَّى يَكُونَ صِدِّيقًا وَإِنَّ الْكَذِبَ يَهْدِي إِلَى الْفُجُورِ وَإِنَّ الْفُجُورَ يَهْدِي إِلَى النَّارِ",
-  "english": "Truthfulness leads to righteousness, and righteousness leads to Paradise. A person continues to speak the truth until he is recorded as a truthful person. Lying leads to wickedness, and wickedness leads to the Fire.",
-  "romanUrdu": "Sachai neki ki taraf le jati hai aur neki Jannat ki taraf le jati hai. Aadmi lagataar sach bolta rehta hai yahan tak ke Allah ke yahan sachcha likh diya jata hai. Aur jhoot burai ki taraf le jata hai aur burai Jahannam ki taraf le jati hai.",
-  "urdu": "سچائی نیکی کی طرف لے جاتی ہے اور نیکی جنت کی طرف لے جاتی ہے۔ آدمی مسلسل سچ بولتا رہتا ہے یہاں تک کہ اللہ کے ہاں سچا لکھ دیا جاتا ہے۔ اور جھوٹ برائی کی طرف لے جاتا ہے اور برائی جہنم کی طرف لے جاتی ہے۔",
-  "source": "Sahih al-Bukhari 6094",
-  "grade": "Sahih",
-  "url": "https://sunnah.com/bukhari:6094"
-},
-{
-  "id": 36,
-  "narrator": "Hazrat Tamim Ad-Dari رضي الله عنه se riwayat hai:",
-  "arabic": "الدِّينُ النَّصِيحَةُ قُلْنَا لِمَنْ قَالَ لِلَّهِ وَلِكِتَابِهِ وَلِرَسُولِهِ وَلِأَئِمَّةِ الْمُسْلِمِينَ وَعَامَّتِهِمْ",
-  "english": "The religion is sincere advice. We asked: To whom? He replied: To Allah, His Book, His Messenger, the leaders of the Muslims, and their common people.",
-  "romanUrdu": "Deen khair-khwahi ka naam hai. Humne arz kiya: Kis ke liye? Aap ﷺ ne farmaya: Allah ke liye, Uski Kitab ke liye, Uske Rasool ke liye, Musalmanon ke rehnumaon ke liye aur tamam Musalmanon ke liye.",
-  "urdu": "دین خیر خواہی کا نام ہے۔ ہم نے عرض کیا: کس کے لیے؟ آپ ﷺ نے فرمایا: اللہ کے لیے، اس کی کتاب کے لیے، اس کے رسول کے لیے، مسلمانوں کے رہنماؤں کے لیے اور تمام مسلمانوں کے لیے۔",
-  "source": "Sahih Muslim 55a",
-  "grade": "Sahih",
-  "url": "https://sunnah.com/muslim:55"
-},
+  {
+    "id": 33,
+    "narrator": "Hazrat Abu Hurairah رضي الله عنه se riwayat hai:",
+    "arabic": "إِذَا مَاتَ الْإِنْسَانُ انْقَطَعَ عَنْهُ عَمَلُهُ إِلَّا مِنْ ثَلَاثَةٍ إِلَّا مِنْ صَدَقَةٍ جَارِيَةٍ أَوْ عِلْمٍ يُنْتَفَعُ بِهِ أَوْ وَلَدٍ صَالِحٍ يَدْعُو لَهُ",
+    "english": "When a person dies, his deeds come to an end except for three: ongoing charity, knowledge that benefits others, or a righteous child who prays for him.",
+    "romanUrdu": "Jab insaan wafat pa jata hai to uske aamaal ka silsila khatam ho jata hai siwaye teen cheezon ke: sadaqah jariyah, aisa ilm jisse log faida uthayein, ya nek aulaad jo uske liye dua kare.",
+    "urdu": "جب انسان وفات پا جاتا ہے تو اس کے اعمال کا سلسلہ ختم ہو جاتا ہے سوائے تین چیزوں کے: صدقہ جاریہ، ایسا علم جس سے لوگ فائدہ اٹھائیں، یا نیک اولاد جو اس کے لیے دعا کرے۔",
+    "source": "Sahih Muslim 1631",
+    "grade": "Sahih",
+    "url": "https://sunnah.com/muslim:1631"
+  },
+  {
+    "id": 34,
+    "narrator": "Hazrat Abu Masud Al-Ansari رضي الله عنه se riwayat hai:",
+    "arabic": "مَنْ دَلَّ عَلَى خَيْرٍ فَلَهُ مِثْلُ أَجْرِ فَاعِلِهِ",
+    "english": "Whoever guides someone towards a good deed will receive a reward similar to the reward of the person who performs it.",
+    "romanUrdu": "Jo shakhs kisi ko neki ka rasta bataye, uske liye bhi utna hi ajr hai jitna us neki ko karne wale ke liye hai.",
+    "urdu": "جو شخص کسی کو نیکی کا راستہ بتائے، اس کے لیے بھی اتنا ہی اجر ہے جتنا اس نیکی کو کرنے والے کے لیے ہے۔",
+    "source": "Sahih Muslim 1893a",
+    "grade": "Sahih",
+    "url": "https://sunnah.com/muslim:1893a"
+  },
+  {
+    "id": 35,
+    "narrator": "Hazrat Abdullah ibn Masud رضي الله عنه se riwayat hai:",
+    "arabic": "إِنَّ الصِّدْقَ يَهْدِي إِلَى الْبِرِّ وَإِنَّ الْبِرَّ يَهْدِي إِلَى الْجَنَّةِ وَإِنَّ الرَّجُلَ لَيَصْدُقُ حَتَّى يَكُونَ صِدِّيقًا وَإِنَّ الْكَذِبَ يَهْدِي إِلَى الْفُجُورِ وَإِنَّ الْفُجُورَ يَهْدِي إِلَى النَّارِ",
+    "english": "Truthfulness leads to righteousness, and righteousness leads to Paradise. A person continues to speak the truth until he is recorded as a truthful person. Lying leads to wickedness, and wickedness leads to the Fire.",
+    "romanUrdu": "Sachai neki ki taraf le jati hai aur neki Jannat ki taraf le jati hai. Aadmi lagataar sach bolta rehta hai yahan tak ke Allah ke yahan sachcha likh diya jata hai. Aur jhoot burai ki taraf le jata hai aur burai Jahannam ki taraf le jati hai.",
+    "urdu": "سچائی نیکی کی طرف لے جاتی ہے اور نیکی جنت کی طرف لے جاتی ہے۔ آدمی مسلسل سچ بولتا رہتا ہے یہاں تک کہ اللہ کے ہاں سچا لکھ دیا جاتا ہے۔ اور جھوٹ برائی کی طرف لے جاتا ہے اور برائی جہنم کی طرف لے جاتی ہے۔",
+    "source": "Sahih al-Bukhari 6094",
+    "grade": "Sahih",
+    "url": "https://sunnah.com/bukhari:6094"
+  },
+  {
+    "id": 36,
+    "narrator": "Hazrat Tamim Ad-Dari رضي الله عنه se riwayat hai:",
+    "arabic": "الدِّينُ النَّصِيحَةُ قُلْنَا لِمَنْ قَالَ لِلَّهِ وَلِكِتَابِهِ وَلِرَسُولِهِ وَلِأَئِمَّةِ الْمُسْلِمِينَ وَعَامَّتِهِمْ",
+    "english": "The religion is sincere advice. We asked: To whom? He replied: To Allah, His Book, His Messenger, the leaders of the Muslims, and their common people.",
+    "romanUrdu": "Deen khair-khwahi ka naam hai. Humne arz kiya: Kis ke liye? Aap ﷺ ne farmaya: Allah ke liye, Uski Kitab ke liye, Uske Rasool ke liye, Musalmanon ke rehnumaon ke liye aur tamam Musalmanon ke liye.",
+    "urdu": "دین خیر خواہی کا نام ہے۔ ہم نے عرض کیا: کس کے لیے؟ آپ ﷺ نے فرمایا: اللہ کے لیے، اس کی کتاب کے لیے، اس کے رسول کے لیے، مسلمانوں کے رہنماؤں کے لیے اور تمام مسلمانوں کے لیے۔",
+    "source": "Sahih Muslim 55a",
+    "grade": "Sahih",
+    "url": "https://sunnah.com/muslim:55"
+  },
 
-{
-  "id": 37,
-  "narrator": "Hazrat Abu Hurairah رضي الله عنه se riwayat hai:",
-  "arabic": "كُلُّ سُلاَمَى مِنَ النَّاسِ عَلَيْهِ صَدَقَةٌ كُلَّ يَوْمٍ تَطْلُعُ فِيهِ الشَّمْسُ، يَعْدِلُ بَيْنَ الاِثْنَيْنِ صَدَقَةٌ، وَيُعِينُ الرَّجُلَ عَلَى دَابَّتِهِ، فَيَحْمِلُ عَلَيْهَا، أَوْ يَرْفَعُ عَلَيْهَا مَتَاعَهُ صَدَقَةٌ، وَالْكَلِمَةُ الطَّيِّبَةُ صَدَقَةٌ، وَكُلُّ خَطْوَةٍ يَخْطُوهَا إِلَى الصَّلاَةِ صَدَقَةٌ، وَيُمِيطُ الأَذَى عَنِ الطَّرِيقِ صَدَقَةٌ",
-  "english": "Every joint of a person must give charity each day the sun rises. Judging fairly between two people is charity. Helping someone with his riding animal is charity. A good word is charity, every step taken towards prayer is charity, and removing something harmful from the road is charity.",
-  "romanUrdu": "Insaan ke jism ke har jod par har din sadqah wajib hota hai. Do logon ke darmiyan insaaf karna sadqah hai. Kisi shakhs ko uski sawari par madad dena sadqah hai. Achhi baat kehna sadqah hai, namaz ke liye uthaya gaya har qadam sadqah hai aur raste se takleef dene wali cheez hata dena bhi sadqah hai.",
-  "urdu": "انسان کے جسم کے ہر جوڑ پر ہر دن صدقہ لازم ہوتا ہے۔ دو لوگوں کے درمیان انصاف کرنا صدقہ ہے۔ کسی شخص کو اس کی سواری پر مدد دینا صدقہ ہے۔ اچھی بات کہنا صدقہ ہے، نماز کے لیے اٹھایا گیا ہر قدم صدقہ ہے اور راستے سے تکلیف دینے والی چیز ہٹا دینا بھی صدقہ ہے۔",
-  "source": "Sahih al-Bukhari 2989",
-  "grade": "Sahih",
-  "url": "https://sunnah.com/bukhari:2989"
-},
-{
-  "id": 38,
-  "narrator": "Hazrat Abdullah ibn Umar رضي الله عنهما se riwayat hai:",
-  "arabic": "الْحَيَاءُ مِنَ الإِيمَانِ",
-  "english": "Modesty is part of faith.",
-  "romanUrdu": "Haya iman ka hissa hai.",
-  "urdu": "حیا ایمان کا حصہ ہے۔",
-  "source": "Sahih Muslim 36a",
-  "grade": "Sahih",
-  "url": "https://sunnah.com/muslim:36a"
-},
-{
-  "id": 39,
-  "narrator": "Hazrat Abdullah ibn Masud رضي الله عنه se riwayat hai:",
-  "arabic": "لاَ يَدْخُلُ الْجَنَّةَ مَنْ كَانَ فِي قَلْبِهِ مِثْقَالُ ذَرَّةٍ مِنْ كِبْرٍ. قَالَ رَجُلٌ إِنَّ الرَّجُلَ يُحِبُّ أَنْ يَكُونَ ثَوْبُهُ حَسَنًا وَنَعْلُهُ حَسَنَةً. قَالَ إِنَّ اللَّهَ جَمِيلٌ يُحِبُّ الْجَمَالَ الْكِبْرُ بَطَرُ الْحَقِّ وَغَمْطُ النَّاسِ",
-  "english": "No one who has even a mustard seed's weight of arrogance in his heart will enter Paradise. A man said: A person likes his clothes and shoes to be beautiful. The Prophet ﷺ replied: Allah is Beautiful and loves beauty. Arrogance means rejecting the truth and looking down on people.",
-  "romanUrdu": "Jis shakhs ke dil mein rai ke dane ke barabar bhi takabbur hoga woh Jannat mein dakhil nahi hoga. Ek shakhs ne arz kiya: Insaan pasand karta hai ke uske kapde aur jootey achhe hon. Aap ﷺ ne farmaya: Beshak Allah khoobsurat hai aur khoobsurti ko pasand farmata hai. Takabbur haq ko thukrana aur logon ko haqeer samajhna hai.",
-  "urdu": "جس شخص کے دل میں رائی کے دانے کے برابر بھی تکبر ہوگا وہ جنت میں داخل نہیں ہوگا۔ ایک شخص نے عرض کیا: انسان پسند کرتا ہے کہ اس کے کپڑے اور جوتے اچھے ہوں۔ آپ ﷺ نے فرمایا: بے شک اللہ خوبصورت ہے اور خوبصورتی کو پسند فرماتا ہے۔ تکبر حق کو ٹھکرانا اور لوگوں کو حقیر سمجھنا ہے۔",
-  "source": "Sahih Muslim 91a",
-  "grade": "Sahih",
-  "url": "https://sunnah.com/muslim:91a"
-},
-{
-  "id": 40,
-  "narrator": "Hazrat Abu Barzah Al-Aslami رضي الله عنه se riwayat hai:",
-  "arabic": "قُلْتُ يَا نَبِيَّ اللَّهِ عَلِّمْنِي شَيْئًا أَنْتَفِعُ بِهِ قَالَ اعْزِلِ الأَذَى عَنْ طَرِيقِ الْمُسْلِمِينَ",
-  "english": "I said: O Prophet of Allah, teach me something from which I may benefit. He ﷺ said: Remove harmful things from the paths of the Muslims.",
-  "romanUrdu": "Maine arz kiya: Aye Allah ke Nabi ﷺ! Mujhe koi aisi baat sikhaiye jisse main faida utha sakun. Aap ﷺ ne farmaya: Musalmanon ke raston se takleef dene wali cheez hata do.",
-  "urdu": "میں نے عرض کیا: اے اللہ کے نبی ﷺ! مجھے کوئی ایسی بات سکھائیے جس سے میں فائدہ اٹھا سکوں۔ آپ ﷺ نے فرمایا: مسلمانوں کے راستوں سے تکلیف دینے والی چیز ہٹا دو۔",
-  "source": "Sahih Muslim 2618a",
-  "grade": "Sahih",
-  "url": "https://sunnah.com/muslim:2618a"
-}
+  {
+    "id": 37,
+    "narrator": "Hazrat Abu Hurairah رضي الله عنه se riwayat hai:",
+    "arabic": "كُلُّ سُلاَمَى مِنَ النَّاسِ عَلَيْهِ صَدَقَةٌ كُلَّ يَوْمٍ تَطْلُعُ فِيهِ الشَّمْسُ، يَعْدِلُ بَيْنَ الاِثْنَيْنِ صَدَقَةٌ، وَيُعِينُ الرَّجُلَ عَلَى دَابَّتِهِ، فَيَحْمِلُ عَلَيْهَا، أَوْ يَرْفَعُ عَلَيْهَا مَتَاعَهُ صَدَقَةٌ، وَالْكَلِمَةُ الطَّيِّبَةُ صَدَقَةٌ، وَكُلُّ خَطْوَةٍ يَخْطُوهَا إِلَى الصَّلاَةِ صَدَقَةٌ، وَيُمِيطُ الأَذَى عَنِ الطَّرِيقِ صَدَقَةٌ",
+    "english": "Every joint of a person must give charity each day the sun rises. Judging fairly between two people is charity. Helping someone with his riding animal is charity. A good word is charity, every step taken towards prayer is charity, and removing something harmful from the road is charity.",
+    "romanUrdu": "Insaan ke jism ke har jod par har din sadqah wajib hota hai. Do logon ke darmiyan insaaf karna sadqah hai. Kisi shakhs ko uski sawari par madad dena sadqah hai. Achhi baat kehna sadqah hai, namaz ke liye uthaya gaya har qadam sadqah hai aur raste se takleef dene wali cheez hata dena bhi sadqah hai.",
+    "urdu": "انسان کے جسم کے ہر جوڑ پر ہر دن صدقہ لازم ہوتا ہے۔ دو لوگوں کے درمیان انصاف کرنا صدقہ ہے۔ کسی شخص کو اس کی سواری پر مدد دینا صدقہ ہے۔ اچھی بات کہنا صدقہ ہے، نماز کے لیے اٹھایا گیا ہر قدم صدقہ ہے اور راستے سے تکلیف دینے والی چیز ہٹا دینا بھی صدقہ ہے۔",
+    "source": "Sahih al-Bukhari 2989",
+    "grade": "Sahih",
+    "url": "https://sunnah.com/bukhari:2989"
+  },
+  {
+    "id": 38,
+    "narrator": "Hazrat Abdullah ibn Umar رضي الله عنهما se riwayat hai:",
+    "arabic": "الْحَيَاءُ مِنَ الإِيمَانِ",
+    "english": "Modesty is part of faith.",
+    "romanUrdu": "Haya iman ka hissa hai.",
+    "urdu": "حیا ایمان کا حصہ ہے۔",
+    "source": "Sahih Muslim 36a",
+    "grade": "Sahih",
+    "url": "https://sunnah.com/muslim:36a"
+  },
+  {
+    "id": 39,
+    "narrator": "Hazrat Abdullah ibn Masud رضي الله عنه se riwayat hai:",
+    "arabic": "لاَ يَدْخُلُ الْجَنَّةَ مَنْ كَانَ فِي قَلْبِهِ مِثْقَالُ ذَرَّةٍ مِنْ كِبْرٍ. قَالَ رَجُلٌ إِنَّ الرَّجُلَ يُحِبُّ أَنْ يَكُونَ ثَوْبُهُ حَسَنًا وَنَعْلُهُ حَسَنَةً. قَالَ إِنَّ اللَّهَ جَمِيلٌ يُحِبُّ الْجَمَالَ الْكِبْرُ بَطَرُ الْحَقِّ وَغَمْطُ النَّاسِ",
+    "english": "No one who has even a mustard seed's weight of arrogance in his heart will enter Paradise. A man said: A person likes his clothes and shoes to be beautiful. The Prophet ﷺ replied: Allah is Beautiful and loves beauty. Arrogance means rejecting the truth and looking down on people.",
+    "romanUrdu": "Jis shakhs ke dil mein rai ke dane ke barabar bhi takabbur hoga woh Jannat mein dakhil nahi hoga. Ek shakhs ne arz kiya: Insaan pasand karta hai ke uske kapde aur jootey achhe hon. Aap ﷺ ne farmaya: Beshak Allah khoobsurat hai aur khoobsurti ko pasand farmata hai. Takabbur haq ko thukrana aur logon ko haqeer samajhna hai.",
+    "urdu": "جس شخص کے دل میں رائی کے دانے کے برابر بھی تکبر ہوگا وہ جنت میں داخل نہیں ہوگا۔ ایک شخص نے عرض کیا: انسان پسند کرتا ہے کہ اس کے کپڑے اور جوتے اچھے ہوں۔ آپ ﷺ نے فرمایا: بے شک اللہ خوبصورت ہے اور خوبصورتی کو پسند فرماتا ہے۔ تکبر حق کو ٹھکرانا اور لوگوں کو حقیر سمجھنا ہے۔",
+    "source": "Sahih Muslim 91a",
+    "grade": "Sahih",
+    "url": "https://sunnah.com/muslim:91a"
+  },
+  {
+    "id": 40,
+    "narrator": "Hazrat Abu Barzah Al-Aslami رضي الله عنه se riwayat hai:",
+    "arabic": "قُلْتُ يَا نَبِيَّ اللَّهِ عَلِّمْنِي شَيْئًا أَنْتَفِعُ بِهِ قَالَ اعْزِلِ الأَذَى عَنْ طَرِيقِ الْمُسْلِمِينَ",
+    "english": "I said: O Prophet of Allah, teach me something from which I may benefit. He ﷺ said: Remove harmful things from the paths of the Muslims.",
+    "romanUrdu": "Maine arz kiya: Aye Allah ke Nabi ﷺ! Mujhe koi aisi baat sikhaiye jisse main faida utha sakun. Aap ﷺ ne farmaya: Musalmanon ke raston se takleef dene wali cheez hata do.",
+    "urdu": "میں نے عرض کیا: اے اللہ کے نبی ﷺ! مجھے کوئی ایسی بات سکھائیے جس سے میں فائدہ اٹھا سکوں۔ آپ ﷺ نے فرمایا: مسلمانوں کے راستوں سے تکلیف دینے والی چیز ہٹا دو۔",
+    "source": "Sahih Muslim 2618a",
+    "grade": "Sahih",
+    "url": "https://sunnah.com/muslim:2618a"
+  },
+  {
+    id: 41,
+    narrator: "Hazrat Aishah رضي الله عنها se riwayat hai:",
+    arabic: "إِنَّ اللَّهَ رَفِيقٌ يُحِبُّ الرِّفْقَ وَيُعْطِي عَلَى الرِّفْقِ مَا لَا يُعْطِي عَلَى الْعُنْفِ وَمَا لَا يُعْطِي عَلَى مَا سِوَاهُ",
+    english: "Allah is Gentle and loves gentleness. He grants through gentleness what He does not grant through harshness, nor through anything else.",
+    romanUrdu: "Beshak Allah narmi farmane wala hai aur narmi ko pasand farmata hai. Woh narmi par woh ata farmata hai jo sakhti par aur kisi doosri cheez par ata nahi farmata.",
+    urdu: "بے شک اللہ نرمی فرمانے والا ہے اور نرمی کو پسند فرماتا ہے۔ وہ نرمی پر وہ عطا فرماتا ہے جو سختی پر اور کسی دوسری چیز پر عطا نہیں فرماتا۔",
+    source: "Sahih Muslim 2593",
+    grade: "Sahih",
+    url: "https://sunnah.com/muslim:2593"
+  },
+
+  {
+    id: 42,
+    narrator: "Hazrat Abu Musa Ashari رضي الله عنه se riwayat hai:",
+    arabic: "الْمُؤْمِنُ لِلْمُؤْمِنِ كَالْبُنْيَانِ يَشُدُّ بَعْضُهُ بَعْضًا",
+    english: "A believer to another believer is like a building whose different parts strengthen one another.",
+    romanUrdu: "Ek momin doosre momin ke liye imarat ki tarah hai, jiska ek hissa doosre hisse ko mazboot karta hai.",
+    urdu: "ایک مومن دوسرے مومن کے لیے عمارت کی طرح ہے جس کا ایک حصہ دوسرے حصے کو مضبوط کرتا ہے۔",
+    source: "Sahih al-Bukhari 6026",
+    grade: "Sahih",
+    url: "https://sunnah.com/bukhari:6026"
+  },
+
+  {
+    id: 43,
+    narrator: "Hazrat Abu Hurairah رضي الله عنه se riwayat hai:",
+    arabic: "مَا نَقَصَتْ صَدَقَةٌ مِنْ مَالٍ وَمَا زَادَ اللَّهُ عَبْدًا بِعَفْوٍ إِلَّا عِزًّا وَمَا تَوَاضَعَ أَحَدٌ لِلَّهِ إِلَّا رَفَعَهُ اللَّهُ",
+    english: "Charity does not decrease wealth. Whoever forgives another, Allah increases him in honor. And whoever humbles himself for Allah, Allah raises him in status.",
+    romanUrdu: "Sadqah dene se maal kam nahi hota. Jo shakhs maaf karta hai Allah uski izzat badhata hai. Aur jo Allah ke liye aajizi ikhtiyar karta hai Allah uska martaba buland farmata hai.",
+    urdu: "صدقہ دینے سے مال کم نہیں ہوتا۔ جو شخص معاف کرتا ہے اللہ اس کی عزت بڑھاتا ہے۔ اور جو اللہ کے لیے عاجزی اختیار کرتا ہے اللہ اس کا مرتبہ بلند فرماتا ہے۔",
+    source: "Sahih Muslim 2588",
+    grade: "Sahih",
+    url: "https://sunnah.com/muslim:2588"
+  },
+
+  {
+    id: 44,
+    narrator: "Hazrat Abu Darda رضي الله عنه se riwayat hai:",
+    arabic: "مَا شَيْءٌ أَثْقَلُ فِي مِيزَانِ الْمُؤْمِنِ يَوْمَ الْقِيَامَةِ مِنْ خُلُقٍ حَسَنٍ وَإِنَّ اللَّهَ لَيُبْغِضُ الْفَاحِشَ الْبَذِيءَ",
+    english: "Nothing is heavier on the believer's scale on the Day of Judgment than good character. And Allah dislikes the shameless and foul-mouthed person.",
+    romanUrdu: "Qayamat ke din momin ke mizaan mein achhe akhlaaq se zyada bhaari koi cheez nahi hogi. Aur beshak Allah behaya aur bad-zabaan shakhs ko napasand farmata hai.",
+    urdu: "قیامت کے دن مومن کے میزان میں اچھے اخلاق سے زیادہ بھاری کوئی چیز نہیں ہوگی۔ اور بے شک اللہ بےحیا اور بدزبان شخص کو ناپسند فرماتا ہے۔",
+    source: "Jami at-Tirmidhi 2002",
+    grade: "Hasan Sahih",
+    url: "https://sunnah.com/tirmidhi:2002"
+  }
 
 
 ];
