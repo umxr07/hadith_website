@@ -398,6 +398,52 @@ const hadiths = [
   "source": "Sahih Muslim 55a",
   "grade": "Sahih",
   "url": "https://sunnah.com/muslim:55"
+},
+
+{
+  "id": 37,
+  "narrator": "Hazrat Abu Hurairah رضي الله عنه se riwayat hai:",
+  "arabic": "كُلُّ سُلاَمَى مِنَ النَّاسِ عَلَيْهِ صَدَقَةٌ كُلَّ يَوْمٍ تَطْلُعُ فِيهِ الشَّمْسُ، يَعْدِلُ بَيْنَ الاِثْنَيْنِ صَدَقَةٌ، وَيُعِينُ الرَّجُلَ عَلَى دَابَّتِهِ، فَيَحْمِلُ عَلَيْهَا، أَوْ يَرْفَعُ عَلَيْهَا مَتَاعَهُ صَدَقَةٌ، وَالْكَلِمَةُ الطَّيِّبَةُ صَدَقَةٌ، وَكُلُّ خَطْوَةٍ يَخْطُوهَا إِلَى الصَّلاَةِ صَدَقَةٌ، وَيُمِيطُ الأَذَى عَنِ الطَّرِيقِ صَدَقَةٌ",
+  "english": "Every joint of a person must give charity each day the sun rises. Judging fairly between two people is charity. Helping someone with his riding animal is charity. A good word is charity, every step taken towards prayer is charity, and removing something harmful from the road is charity.",
+  "romanUrdu": "Insaan ke jism ke har jod par har din sadqah wajib hota hai. Do logon ke darmiyan insaaf karna sadqah hai. Kisi shakhs ko uski sawari par madad dena sadqah hai. Achhi baat kehna sadqah hai, namaz ke liye uthaya gaya har qadam sadqah hai aur raste se takleef dene wali cheez hata dena bhi sadqah hai.",
+  "urdu": "انسان کے جسم کے ہر جوڑ پر ہر دن صدقہ لازم ہوتا ہے۔ دو لوگوں کے درمیان انصاف کرنا صدقہ ہے۔ کسی شخص کو اس کی سواری پر مدد دینا صدقہ ہے۔ اچھی بات کہنا صدقہ ہے، نماز کے لیے اٹھایا گیا ہر قدم صدقہ ہے اور راستے سے تکلیف دینے والی چیز ہٹا دینا بھی صدقہ ہے۔",
+  "source": "Sahih al-Bukhari 2989",
+  "grade": "Sahih",
+  "url": "https://sunnah.com/bukhari:2989"
+},
+{
+  "id": 38,
+  "narrator": "Hazrat Abdullah ibn Umar رضي الله عنهما se riwayat hai:",
+  "arabic": "الْحَيَاءُ مِنَ الإِيمَانِ",
+  "english": "Modesty is part of faith.",
+  "romanUrdu": "Haya iman ka hissa hai.",
+  "urdu": "حیا ایمان کا حصہ ہے۔",
+  "source": "Sahih Muslim 36a",
+  "grade": "Sahih",
+  "url": "https://sunnah.com/muslim:36a"
+},
+{
+  "id": 39,
+  "narrator": "Hazrat Abdullah ibn Masud رضي الله عنه se riwayat hai:",
+  "arabic": "لاَ يَدْخُلُ الْجَنَّةَ مَنْ كَانَ فِي قَلْبِهِ مِثْقَالُ ذَرَّةٍ مِنْ كِبْرٍ. قَالَ رَجُلٌ إِنَّ الرَّجُلَ يُحِبُّ أَنْ يَكُونَ ثَوْبُهُ حَسَنًا وَنَعْلُهُ حَسَنَةً. قَالَ إِنَّ اللَّهَ جَمِيلٌ يُحِبُّ الْجَمَالَ الْكِبْرُ بَطَرُ الْحَقِّ وَغَمْطُ النَّاسِ",
+  "english": "No one who has even a mustard seed's weight of arrogance in his heart will enter Paradise. A man said: A person likes his clothes and shoes to be beautiful. The Prophet ﷺ replied: Allah is Beautiful and loves beauty. Arrogance means rejecting the truth and looking down on people.",
+  "romanUrdu": "Jis shakhs ke dil mein rai ke dane ke barabar bhi takabbur hoga woh Jannat mein dakhil nahi hoga. Ek shakhs ne arz kiya: Insaan pasand karta hai ke uske kapde aur jootey achhe hon. Aap ﷺ ne farmaya: Beshak Allah khoobsurat hai aur khoobsurti ko pasand farmata hai. Takabbur haq ko thukrana aur logon ko haqeer samajhna hai.",
+  "urdu": "جس شخص کے دل میں رائی کے دانے کے برابر بھی تکبر ہوگا وہ جنت میں داخل نہیں ہوگا۔ ایک شخص نے عرض کیا: انسان پسند کرتا ہے کہ اس کے کپڑے اور جوتے اچھے ہوں۔ آپ ﷺ نے فرمایا: بے شک اللہ خوبصورت ہے اور خوبصورتی کو پسند فرماتا ہے۔ تکبر حق کو ٹھکرانا اور لوگوں کو حقیر سمجھنا ہے۔",
+  "source": "Sahih Muslim 91a",
+  "grade": "Sahih",
+  "url": "https://sunnah.com/muslim:91a"
+},
+{
+  "id": 40,
+  "narrator": "Hazrat Abu Barzah Al-Aslami رضي الله عنه se riwayat hai:",
+  "arabic": "قُلْتُ يَا نَبِيَّ اللَّهِ عَلِّمْنِي شَيْئًا أَنْتَفِعُ بِهِ قَالَ اعْزِلِ الأَذَى عَنْ طَرِيقِ الْمُسْلِمِينَ",
+  "english": "I said: O Prophet of Allah, teach me something from which I may benefit. He ﷺ said: Remove harmful things from the paths of the Muslims.",
+  "romanUrdu": "Maine arz kiya: Aye Allah ke Nabi ﷺ! Mujhe koi aisi baat sikhaiye jisse main faida utha sakun. Aap ﷺ ne farmaya: Musalmanon ke raston se takleef dene wali cheez hata do.",
+  "urdu": "میں نے عرض کیا: اے اللہ کے نبی ﷺ! مجھے کوئی ایسی بات سکھائیے جس سے میں فائدہ اٹھا سکوں۔ آپ ﷺ نے فرمایا: مسلمانوں کے راستوں سے تکلیف دینے والی چیز ہٹا دو۔",
+  "source": "Sahih Muslim 2618a",
+  "grade": "Sahih",
+  "url": "https://sunnah.com/muslim:2618a"
 }
+
 
 ];
