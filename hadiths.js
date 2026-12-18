@@ -579,6 +579,49 @@ const hadiths = [
     grade: "Sahih",
     url: "https://sunnah.com/bukhari:6502"
   },
-
+  {
+    id: 45,
+    narrator: "Hazrat Abdullah bin Umar رضي الله عنهما se riwayat hai:",
+    arabic: "كُنْ فِي الدُّنْيَا كَأَنَّكَ غَرِيبٌ أَوْ عَابِرُ سَبِيلٍ",
+    english: "The Messenger of Allah ﷺ said: Be in this world as if you were a stranger or a traveller.",
+    romanUrdu: "Duniya mein is tarah raho jaise tum ek ajnabi ho ya raaste se guzarne wale musafir ho.",
+    urdu: "دنیا میں اس طرح رہو جیسے تم ایک اجنبی ہو یا راستے سے گزرنے والے مسافر ہو۔",
+    source: "Sahih al-Bukhari 6416",
+    grade: "Sahih",
+    url: "https://sunnah.com/bukhari:6416"
+  },
+  {
+    id: 46,
+    narrator: "Hazrat Abu Hurairah رضي الله عنه se riwayat hai:",
+    arabic: "لَنْ يُدْخِلَ أَحَدًا عَمَلُهُ الْجَنَّةَ",
+    english: "The Messenger of Allah ﷺ said: No one's deeds alone will make him enter Paradise. The Companions asked, 'Not even you, O Messenger of Allah?' He replied, 'Not even me, unless Allah covers me with His grace and mercy.' He then advised them to remain moderate and do what they are able to do.",
+    romanUrdu: "Rasulullah ﷺ ne farmaya: Kisi ko bhi uske aamaal akele Jannat mein dakhil nahi karenge. Sahaba رضي الله عنهم ne arz kiya: Kya aap bhi nahi? Aap ﷺ ne farmaya: Main bhi nahi, jab tak Allah mujhe apne fazl aur rahmat se na dhaanp le. Phir Aap ﷺ ne aamaal mein aitidaal ikhtiyar karne ki naseehat farmayi.",
+    urdu: "رسول اللہ ﷺ نے فرمایا: کسی کو بھی اس کے اعمال اکیلے جنت میں داخل نہیں کریں گے۔ صحابہ رضي الله عنهم نے عرض کیا: کیا آپ بھی نہیں؟ آپ ﷺ نے فرمایا: میں بھی نہیں، جب تک اللہ مجھے اپنے فضل اور رحمت سے نہ ڈھانپ لے۔ پھر آپ ﷺ نے اعمال میں اعتدال اختیار کرنے کی نصیحت فرمائی۔",
+    source: "Sahih al-Bukhari 5673",
+    grade: "Sahih",
+    url: "https://sunnah.com/bukhari:5673"
+  },
+  {
+    id: 47,
+    narrator: "Hazrat Abu Hurairah رضي الله عنه se riwayat hai:",
+    arabic: "لَا يُلْدَغُ الْمُؤْمِنُ مِنْ جُحْرٍ وَاحِدٍ مَرَّتَيْنِ",
+    english: "The Prophet ﷺ said: A believer is not stung twice from the same hole.",
+    romanUrdu: "Momin ek hi suraakh se do baar nahi dasa jata.",
+    urdu: "مومن ایک ہی سوراخ سے دو بار نہیں ڈسا جاتا۔",
+    source: "Sahih al-Bukhari 6133",
+    grade: "Sahih",
+    url: "https://sunnah.com/bukhari:6133"
+  },
+  {
+    id: 48,
+    narrator: "Hazrat Abu Musa Al-Ash'ari رضي الله عنه se riwayat hai:",
+    arabic: "مَثَلُ الْمُؤْمِنِ الَّذِي يَقْرَأُ الْقُرْآنَ كَالْأُتْرُجَّةِ طَعْمُهَا طَيِّبٌ وَرِيحُهَا طَيِّبٌ وَالَّذِي لَا يَقْرَأُ كَالتَّمْرَةِ طَعْمُهَا طَيِّبٌ وَلَا رِيحَ لَهَا",
+    english: "The example of a believer who recites the Quran is like a citron: its taste is good and its smell is good. The believer who does not recite the Quran is like a date: its taste is good but it has no fragrance.",
+    romanUrdu: "Quran padhne wale momin ki misaal us naranji jaise phal ki hai jiska zaiqa bhi achha hai aur khushboo bhi. Aur Quran na padhne wale momin ki misaal khajoor jaisi hai jiska zaiqa achha hai lekin khushboo nahi.",
+    urdu: "قرآن پڑھنے والے مومن کی مثال اس ترنج کے پھل جیسی ہے جس کا ذائقہ بھی اچھا ہے اور خوشبو بھی۔ اور قرآن نہ پڑھنے والے مومن کی مثال کھجور جیسی ہے جس کا ذائقہ اچھا ہے لیکن خوشبو نہیں۔",
+    source: "Sahih al-Bukhari 7560",
+    grade: "Sahih",
+    url: "https://sunnah.com/bukhari:7560"
+  },
 
 ];
