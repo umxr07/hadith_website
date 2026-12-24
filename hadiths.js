@@ -92,15 +92,18 @@ const hadiths = [
   },
   {
     "id": 9,
-    "narrator": "Hazrat Shaqiq bin Salamah رضي الله عنه se riwayat hai:",
-    "arabic": "عن أبى وائل شقيق بن سلمة قال‏:‏ كان ابن مسعود رضي الله عنه يذكرنا في كل خميس، فقال له رجل‏:‏ يا أبا عبد الرحمن، لوددت أنك ذكرتنا كل يوم، فقال‏:‏ أما إنه يمنعني من ذلك أني أكره أن أملكم وإني أتخولكم بالموعظة، كما كان رسول الله صلى الله عليه وسلم يتخولنا بها مخافة السآمة علينا‏.‏",
-    "english": "Shaqiq bin Salamah reported: Ibn Masud used to preach to us every Thursday. A man said to him, “O Abu Abdur-Rahman, I wish you would remind us every day.” Ibn Masud replied that what prevented him was his dislike of tiring them. He chose suitable times to advise them, just as the Messenger of Allah ﷺ used to choose suitable times for preaching to them, fearing that they might become bored.",
-    "romanUrdu": "Hazrat Shaqiq bin Salamah رضي الله عنه bayan karte hain ke Hazrat Abdullah ibn Masud رضي الله عنه har Jumerat ko humein naseehat farmaya karte the. Ek shakhs ne kaha: Ae Abu Abdur-Rahman! Meri khwahish hai ke aap humein har roz naseehat kiya karein. Hazrat Ibn Masud رضي الله عنه ne jawab diya ke mujhe is baat se rokti hai ke main tumhein uktaana nahi chahta. Main tumhare liye naseehat ka munasib waqt chunta hoon, bilkul usi tarah jaise Rasulullah ﷺ hamare liye munasib waqt chuna karte the, taake hum bore na hon.",
-    "urdu": "حضرت شقیق بن سلمہ رضی اللہ عنہ بیان کرتے ہیں کہ حضرت عبداللہ بن مسعود رضی اللہ عنہ ہر جمعرات کو ہمیں نصیحت فرمایا کرتے تھے۔ ایک شخص نے کہا: اے ابو عبدالرحمن! میری خواہش ہے کہ آپ ہمیں ہر روز نصیحت کیا کریں۔ حضرت ابن مسعود رضی اللہ عنہ نے جواب دیا کہ مجھے اس بات سے روکتی ہے کہ میں تمہیں اکتا نا نہیں چاہتا۔ میں تمہارے لیے نصیحت کا مناسب وقت چنتا ہوں، بالکل اسی طرح جیسے رسول اللہ ﷺ ہمارے لیے مناسب وقت چنا کرتے تھے، تاکہ ہم اکتا نہ جائیں۔",
-    "source": "Riyad as-Salihin 698",
-    "grade": "Sahih — Muttafaqun alayh (Bukhari and Muslim)",
-    "url": "https://sunnah.com/riyadussalihin:698"
+    "narrator": "Abu Hurairah رضي الله عنه se riwayat hai",
+    "arabic": "لَا تَحَاسَدُوا، وَلَا تَنَاجَشُوا، وَلَا تَبَاغَضُوا، وَلَا تَدَابَرُوا، وَلَا يَبِعْ بَعْضُكُمْ عَلَى بَيْعِ بَعْضٍ، وَكُونُوا عِبَادَ اللَّهِ إِخْوَانًا، الْمُسْلِمُ أَخُو الْمُسْلِمِ، لَا يَظْلِمُهُ، وَلَا يَخْذُلُهُ، وَلَا يَكْذِبُهُ، وَلَا يَحْقِرُهُ، التَّقْوَى هَاهُنَا، وَيُشِيرُ إِلَى صَدْرِهِ ثَلَاثَ مَرَّاتٍ، بِحَسْبِ امْرِئٍ مِنَ الشَّرِّ أَنْ يَحْقِرَ أَخَاهُ الْمُسْلِمَ، كُلُّ الْمُسْلِمِ عَلَى الْمُسْلِمِ حَرَامٌ دَمُهُ وَمَالُهُ وَعِرْضُهُ",
+    "english": "The Messenger of Allah ﷺ said: Do not envy one another, hate one another or turn away from one another. Be brothers, servants of Allah. A Muslim is the brother of another Muslim; he does not wrong him, abandon him, lie to him or look down upon him. Piety is here, and he pointed to his chest three times. It is enough evil for a person to look down upon his Muslim brother. The blood, wealth and honour of a Muslim are sacred to another Muslim.",
+    "romanUrdu": "Rasulullah ﷺ ne farmaya: Ek doosre se hasad na karo, nafrat na karo aur ek doosre se munh na phero. Allah ke bande aur aapas mein bhai ban kar raho. Musalman doosre Musalman ka bhai hai; na us par zulm karta hai, na use be-sahara chhodta hai, na usse jhoot bolta hai aur na use haqeer samajhta hai. Taqwa yahan hai, aur Aap ﷺ ne apne seene ki taraf teen martaba ishara farmaya. Kisi Musalman ko haqeer samajhna hi insaan ke liye burai ke taur par kaafi hai. Har Musalman ka khoon, maal aur izzat doosre Musalman par hurmat rakhte hain.",
+    "urdu": "رسول اللہ ﷺ نے فرمایا: ایک دوسرے سے حسد نہ کرو، نفرت نہ کرو اور ایک دوسرے سے منہ نہ پھیرو۔ اللہ کے بندے اور آپس میں بھائی بن کر رہو۔ مسلمان دوسرے مسلمان کا بھائی ہے؛ نہ اس پر ظلم کرتا ہے، نہ اسے بے سہارا چھوڑتا ہے، نہ اس سے جھوٹ بولتا ہے اور نہ اسے حقیر سمجھتا ہے۔ تقویٰ یہاں ہے، اور آپ ﷺ نے اپنے سینے کی طرف تین مرتبہ اشارہ فرمایا۔ کسی مسلمان کو حقیر سمجھنا ہی انسان کے لیے برائی کے طور پر کافی ہے۔ ہر مسلمان کا خون، مال اور عزت دوسرے مسلمان پر حرام ہیں۔",
+    "source": "Sahih Muslim 2564",
+    "grade": "Sahih",
+    "url": "https://sunnah.com/muslim:2564"
   },
+
+
+
   {
     "id": 10,
     "narrator": "Hazrat Muawiyah bin al-Hakam as-Sulami رضي الله عنه se riwayat hai:",
@@ -236,15 +239,16 @@ const hadiths = [
   },
   {
     "id": 22,
-    "narrator": "Abu Hurairah رضي الله عنه se riwayat hai",
-    "arabic": "لَا تَحَاسَدُوا، وَلَا تَنَاجَشُوا، وَلَا تَبَاغَضُوا، وَلَا تَدَابَرُوا، وَلَا يَبِعْ بَعْضُكُمْ عَلَى بَيْعِ بَعْضٍ، وَكُونُوا عِبَادَ اللَّهِ إِخْوَانًا، الْمُسْلِمُ أَخُو الْمُسْلِمِ، لَا يَظْلِمُهُ، وَلَا يَخْذُلُهُ، وَلَا يَكْذِبُهُ، وَلَا يَحْقِرُهُ، التَّقْوَى هَاهُنَا، وَيُشِيرُ إِلَى صَدْرِهِ ثَلَاثَ مَرَّاتٍ، بِحَسْبِ امْرِئٍ مِنَ الشَّرِّ أَنْ يَحْقِرَ أَخَاهُ الْمُسْلِمَ، كُلُّ الْمُسْلِمِ عَلَى الْمُسْلِمِ حَرَامٌ دَمُهُ وَمَالُهُ وَعِرْضُهُ",
-    "english": "The Messenger of Allah ﷺ said: Do not envy one another, hate one another or turn away from one another. Be brothers, servants of Allah. A Muslim is the brother of another Muslim; he does not wrong him, abandon him, lie to him or look down upon him. Piety is here, and he pointed to his chest three times. It is enough evil for a person to look down upon his Muslim brother. The blood, wealth and honour of a Muslim are sacred to another Muslim.",
-    "romanUrdu": "Rasulullah ﷺ ne farmaya: Ek doosre se hasad na karo, nafrat na karo aur ek doosre se munh na phero. Allah ke bande aur aapas mein bhai ban kar raho. Musalman doosre Musalman ka bhai hai; na us par zulm karta hai, na use be-sahara chhodta hai, na usse jhoot bolta hai aur na use haqeer samajhta hai. Taqwa yahan hai, aur Aap ﷺ ne apne seene ki taraf teen martaba ishara farmaya. Kisi Musalman ko haqeer samajhna hi insaan ke liye burai ke taur par kaafi hai. Har Musalman ka khoon, maal aur izzat doosre Musalman par hurmat rakhte hain.",
-    "urdu": "رسول اللہ ﷺ نے فرمایا: ایک دوسرے سے حسد نہ کرو، نفرت نہ کرو اور ایک دوسرے سے منہ نہ پھیرو۔ اللہ کے بندے اور آپس میں بھائی بن کر رہو۔ مسلمان دوسرے مسلمان کا بھائی ہے؛ نہ اس پر ظلم کرتا ہے، نہ اسے بے سہارا چھوڑتا ہے، نہ اس سے جھوٹ بولتا ہے اور نہ اسے حقیر سمجھتا ہے۔ تقویٰ یہاں ہے، اور آپ ﷺ نے اپنے سینے کی طرف تین مرتبہ اشارہ فرمایا۔ کسی مسلمان کو حقیر سمجھنا ہی انسان کے لیے برائی کے طور پر کافی ہے۔ ہر مسلمان کا خون، مال اور عزت دوسرے مسلمان پر حرام ہیں۔",
-    "source": "Sahih Muslim 2564",
-    "grade": "Sahih",
-    "url": "https://sunnah.com/muslim:2564"
+    "narrator": "Hazrat Shaqiq bin Salamah رضي الله عنه se riwayat hai:",
+    "arabic": "عن أبى وائل شقيق بن سلمة قال‏:‏ كان ابن مسعود رضي الله عنه يذكرنا في كل خميس، فقال له رجل‏:‏ يا أبا عبد الرحمن، لوددت أنك ذكرتنا كل يوم، فقال‏:‏ أما إنه يمنعني من ذلك أني أكره أن أملكم وإني أتخولكم بالموعظة، كما كان رسول الله صلى الله عليه وسلم يتخولنا بها مخافة السآمة علينا‏.‏",
+    "english": "Shaqiq bin Salamah reported: Ibn Masud used to preach to us every Thursday. A man said to him, “O Abu Abdur-Rahman, I wish you would remind us every day.” Ibn Masud replied that what prevented him was his dislike of tiring them. He chose suitable times to advise them, just as the Messenger of Allah ﷺ used to choose suitable times for preaching to them, fearing that they might become bored.",
+    "romanUrdu": "Hazrat Shaqiq bin Salamah رضي الله عنه bayan karte hain ke Hazrat Abdullah ibn Masud رضي الله عنه har Jumerat ko humein naseehat farmaya karte the. Ek shakhs ne kaha: Ae Abu Abdur-Rahman! Meri khwahish hai ke aap humein har roz naseehat kiya karein. Hazrat Ibn Masud رضي الله عنه ne jawab diya ke mujhe is baat se rokti hai ke main tumhein uktaana nahi chahta. Main tumhare liye naseehat ka munasib waqt chunta hoon, bilkul usi tarah jaise Rasulullah ﷺ hamare liye munasib waqt chuna karte the, taake hum bore na hon.",
+    "urdu": "حضرت شقیق بن سلمہ رضی اللہ عنہ بیان کرتے ہیں کہ حضرت عبداللہ بن مسعود رضی اللہ عنہ ہر جمعرات کو ہمیں نصیحت فرمایا کرتے تھے۔ ایک شخص نے کہا: اے ابو عبدالرحمن! میری خواہش ہے کہ آپ ہمیں ہر روز نصیحت کیا کریں۔ حضرت ابن مسعود رضی اللہ عنہ نے جواب دیا کہ مجھے اس بات سے روکتی ہے کہ میں تمہیں اکتا نا نہیں چاہتا۔ میں تمہارے لیے نصیحت کا مناسب وقت چنتا ہوں، بالکل اسی طرح جیسے رسول اللہ ﷺ ہمارے لیے مناسب وقت چنا کرتے تھے، تاکہ ہم اکتا نہ جائیں۔",
+    "source": "Riyad as-Salihin 698",
+    "grade": "Sahih — Muttafaqun alayh (Bukhari and Muslim)",
+    "url": "https://sunnah.com/riyadussalihin:698"
   },
+  
   {
     "id": 23,
     "narrator": "Abu Hurairah رضي الله عنه se riwayat hai",
