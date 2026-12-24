@@ -178,5 +178,23 @@ languageInputs.forEach(input => {
   input.addEventListener("change", render);
 });
 
+
+
+
 // Initial render
 render();
+
+
+// Register Service Worker for offline support
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker
+      .register("./service-worker.js")
+      .then(() => {
+        console.log("Offline mode enabled!");
+      })
+      .catch(error => {
+        console.error("Service Worker registration failed:", error);
+      });
+  });
+}
