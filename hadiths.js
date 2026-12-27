@@ -630,15 +630,14 @@ const hadiths = [
     url: "https://sunnah.com/bukhari:7560"
   },
   {
-    "id": 49,
-    "narrator": "Hazrat Juwayriyah bint al-Harith رضي الله عنها se riwayat hai:",
-    "arabic": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ عَدَدَ خَلْقِهِ وَرِضَا نَفْسِهِ وَزِنَةَ عَرْشِهِ وَمِدَادَ كَلِمَاتِهِ",
-    "english": "The Messenger of Allah ﷺ said: I have recited four phrases three times after leaving you. If they were weighed against everything you have recited since morning, they would outweigh it: Glory be to Allah and praise be to Him, as many times as the number of His creation, in accordance with His pleasure, equal to the weight of His Throne, and equal to the ink of His words.",
-    "romanUrdu": "Rasulullah ﷺ ne farmaya: Maine tumhare paas se jaane ke baad ye chaar kalimaat teen martaba kahe hain. Agar inhein tumhare subah se ab tak ke azkar ke saath wazan kiya jaye, toh ye un par bhaari honge: SubhanAllahi wa bihamdihi, adada khalqihi, wa rida nafsihi, wa zinata arshihi, wa midada kalimatihi.",
-    "urdu": "رسول اللہ ﷺ نے فرمایا: میں نے تمہارے پاس سے جانے کے بعد یہ چار کلمات تین مرتبہ کہے ہیں۔ اگر ان کا وزن تمہارے صبح سے اب تک کے اذکار کے ساتھ کیا جائے تو یہ ان پر بھاری ہوں گے۔",
-    "source": "Sahih Muslim 2726a",
-    "grade": "Sahih",
-    "url": "https://sunnah.com/muslim:2726a"
+    id: 49,
+    narrator: "Hazrat Juwayriyah bint al-Harith رضي الله عنها se riwayat hai:",
+    arabic: "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ عَدَدَ خَلْقِهِ وَرِضَا نَفْسِهِ وَزِنَةَ عَرْشِهِ وَمِدَادَ كَلِمَاتِهِ",
+    english: "The Messenger of Allah ﷺ said: I have recited four phrases three times after leaving you. If they were weighed against everything you have recited since morning, they would outweigh it: Glory be to Allah and praise be to Him, as many times as the number of His creation, in accordance with His pleasure, equal to the weight of His Throne, and equal to the ink of His words.",
+    romanUrdu: "Rasulullah ﷺ ne farmaya: Maine tumhare paas se jaane ke baad ye chaar kalimaat teen martaba kahe hain. Agar inhein tumhare subah se ab tak ke azkar ke saath wazan kiya jaye, toh ye un par bhaari honge: SubhanAllahi wa bihamdihi, adada khalqihi, wa rida nafsihi, wa zinata arshihi, wa midada kalimatihi.",
+    urdu: "رسول اللہ ﷺ نے فرمایا: میں نے تمہارے پاس سے جانے کے بعد یہ چار کلمات تین مرتبہ کہے ہیں۔ اگر ان کا وزن تمہارے صبح سے اب تک کے اذکار کے ساتھ کیا جائے تو یہ ان پر بھاری ہوں گے۔",
+    source: "Sahih Muslim 2726a",
+    grade: "Sahih",
+    url: "https://sunnah.com/muslim:2726a"
   }
-
 ];
