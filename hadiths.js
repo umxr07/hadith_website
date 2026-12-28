@@ -102,9 +102,6 @@ const hadiths = [
     "grade": "Sahih",
     "url": "https://sunnah.com/muslim:2564"
   },
-
-
-
   {
     "id": 10,
     "narrator": "Hazrat Muawiyah bin al-Hakam as-Sulami رضي الله عنه se riwayat hai:",
@@ -249,7 +246,6 @@ const hadiths = [
     "grade": "Sahih — Muttafaqun alayh (Bukhari and Muslim)",
     "url": "https://sunnah.com/riyadussalihin:698"
   },
-
   {
     "id": 23,
     "narrator": "Abu Hurairah رضي الله عنه se riwayat hai",
@@ -360,7 +356,6 @@ const hadiths = [
     "grade": "Sahih",
     "url": "https://sunnah.com/bukhari:3554"
   },
-
   {
     "id": 33,
     "narrator": "Hazrat Abu Hurairah رضي الله عنه se riwayat hai:",
@@ -405,7 +400,6 @@ const hadiths = [
     "grade": "Sahih",
     "url": "https://sunnah.com/muslim:55"
   },
-
   {
     "id": 37,
     "narrator": "Hazrat Abu Hurairah رضي الله عنه se riwayat hai:",
@@ -449,7 +443,8 @@ const hadiths = [
     "source": "Sahih Muslim 2618a",
     "grade": "Sahih",
     "url": "https://sunnah.com/muslim:2618a"
-  }, {
+  },
+  {
     "id": 41,
     "narrator": "Hazrat Aishah رضي الله عنها se riwayat hai:",
     "arabic": "إِنَّ اللَّهَ رَفِيقٌ يُحِبُّ الرِّفْقَ وَيُعْطِي عَلَى الرِّفْقِ مَا لَا يُعْطِي عَلَى الْعُنْفِ وَمَا لَا يُعْطِي عَلَى مَا سِوَاهُ",
@@ -460,7 +455,6 @@ const hadiths = [
     "grade": "Sahih",
     "url": "https://sunnah.com/muslim:2593"
   },
-
   {
     "id": 42,
     "narrator": "Hazrat Abu Musa Ashari رضي الله عنه se riwayat hai:",
@@ -472,7 +466,6 @@ const hadiths = [
     "grade": "Sahih",
     "url": "https://sunnah.com/bukhari:6026"
   },
-
   {
     "id": 43,
     "narrator": "Hazrat Abu Hurairah رضي الله عنه se riwayat hai:",
@@ -484,7 +477,6 @@ const hadiths = [
     "grade": "Sahih",
     "url": "https://sunnah.com/muslim:2588"
   },
-
   {
     "id": 44,
     "narrator": "Hazrat Abu Darda رضي الله عنه se riwayat hai:",
