@@ -663,5 +663,17 @@ const hadiths = [
   "source": "Sahih al-Bukhari 2442",
   "grade": "Sahih",
   "url": "https://sunnah.com/bukhari:2442"
-}
+},
+{
+  "id": 62,
+  "narrator": "Hazrat Anas ibn Malik رضي الله عنه se riwayat hai:",
+  "arabic": "لَا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لِأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ",
+  "english": "The Messenger of Allah ﷺ said: None of you truly believes until he loves for his brother what he loves for himself.",
+  "romanUrdu": "Rasulullah ﷺ ne farmaya: Tum mein se koi shakhs us waqt tak kamil imaan wala nahi ho sakta jab tak apne bhai ke liye wahi pasand na kare jo apne liye pasand karta hai.",
+  "urdu": "رسول اللہ ﷺ نے فرمایا: تم میں سے کوئی شخص اس وقت تک کامل ایمان والا نہیں ہو سکتا جب تک اپنے بھائی کے لیے وہی پسند نہ کرے جو اپنے لیے پسند کرتا ہے۔",
+  "source": "Sahih al-Bukhari 13",
+  "grade": "Sahih",
+  "url": "https://sunnah.com/bukhari:13"
+},
+
 ];
