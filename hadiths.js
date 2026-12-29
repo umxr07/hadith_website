@@ -652,5 +652,16 @@ const hadiths = [
   "source": "Sahih Muslim 2699a",
   "grade": "Sahih",
   "url": "https://sunnah.com/muslim:2699a"
+},
+{
+  "id": 60,
+  "narrator": "Hazrat Abdullah ibn Umar رضي الله عنهما se riwayat hai:",
+  "arabic": "الْمُسْلِمُ أَخُو الْمُسْلِمِ لَا يَظْلِمُهُ وَلَا يُسْلِمُهُ وَمَنْ كَانَ فِي حَاجَةِ أَخِيهِ كَانَ اللَّهُ فِي حَاجَتِهِ",
+  "english": "The Messenger of Allah ﷺ said: A Muslim is the brother of another Muslim. He should neither wrong him nor abandon him. Whoever fulfils the needs of his brother, Allah will fulfil his needs.",
+  "romanUrdu": "Rasulullah ﷺ ne farmaya: Ek Musalman doosre Musalman ka bhai hai. Na woh us par zulm karta hai aur na use be-sahara chhorta hai. Jo shakhs apne bhai ki zaroorat poori karta hai, Allah uski zaroorat poori farmata hai.",
+  "urdu": "رسول اللہ ﷺ نے فرمایا: ایک مسلمان دوسرے مسلمان کا بھائی ہے۔ نہ وہ اس پر ظلم کرتا ہے اور نہ اسے بے سہارا چھوڑتا ہے۔ جو شخص اپنے بھائی کی ضرورت پوری کرتا ہے، اللہ اس کی ضرورت پوری فرماتا ہے۔",
+  "source": "Sahih al-Bukhari 2442",
+  "grade": "Sahih",
+  "url": "https://sunnah.com/bukhari:2442"
 }
 ];
