@@ -630,5 +630,27 @@ const hadiths = [
     "source": "Sahih Muslim 2726a",
     "grade": "Sahih",
     "url": "https://sunnah.com/muslim:2726a"
-  }
+  },
+  {
+    "id": 58,
+    "narrator": "Hazrat Aisha رضي الله عنها se riwayat hai:",
+    "arabic": "إِنَّ اللَّهَ رَفِيقٌ يُحِبُّ الرِّفْقَ فِي الْأَمْرِ كُلِّهِ",
+    "english": "The Messenger of Allah ﷺ said: Indeed, Allah is Gentle and loves gentleness in all matters.",
+    "romanUrdu": "Rasulullah ﷺ ne farmaya: Beshak Allah narmi farmane wala hai aur har maamle mein narmi ko pasand farmata hai.",
+    "urdu": "رسول اللہ ﷺ نے فرمایا: بے شک اللہ نرمی فرمانے والا ہے اور ہر معاملے میں نرمی کو پسند فرماتا ہے۔",
+    "source": "Sahih Muslim 2593a",
+    "grade": "Sahih",
+    "url": "https://sunnah.com/muslim:2593a"
+  },
+  {
+  "id": 59,
+  "narrator": "Hazrat Abu Hurairah رضي الله عنه se riwayat hai:",
+  "arabic": "مَنْ نَفَّسَ عَنْ مُؤْمِنٍ كُرْبَةً مِنْ كُرَبِ الدُّنْيَا نَفَّسَ اللَّهُ عَنْهُ كُرْبَةً مِنْ كُرَبِ يَوْمِ الْقِيَامَةِ وَمَنْ يَسَّرَ عَلَى مُعْسِرٍ يَسَّرَ اللَّهُ عَلَيْهِ فِي الدُّنْيَا وَالْآخِرَةِ وَمَنْ سَتَرَ مُسْلِمًا سَتَرَهُ اللَّهُ فِي الدُّنْيَا وَالْآخِرَةِ وَاللَّهُ فِي عَوْنِ الْعَبْدِ مَا كَانَ الْعَبْدُ فِي عَوْنِ أَخِيهِ وَمَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا سَهَّلَ اللَّهُ لَهُ بِهِ طَرِيقًا إِلَى الْجَنَّةِ",
+  "english": "The Messenger of Allah ﷺ said: Whoever relieves a believer of a hardship in this world, Allah will relieve him of a hardship on the Day of Resurrection. Whoever makes things easy for someone in difficulty, Allah will make things easy for him in this world and the Hereafter. Whoever conceals the faults of a Muslim, Allah will conceal his faults in this world and the Hereafter. Allah helps His servant as long as the servant helps his brother. Whoever follows a path seeking knowledge, Allah will make a path to Paradise easy for him.",
+  "romanUrdu": "Rasulullah ﷺ ne farmaya: Jo shakhs kisi momin ki duniya ki takleefon mein se koi takleef door karta hai, Allah Qayamat ke din uski takleefon mein se ek takleef door farmayega. Jo kisi tangdast ke liye aasani paida karta hai, Allah duniya aur Aakhirat mein uske liye aasani paida farmayega. Jo kisi Musalman ke aib chhupata hai, Allah duniya aur Aakhirat mein uske aib chhupayega. Allah apne bande ki madad mein rehta hai jab tak banda apne bhai ki madad mein rehta hai. Jo ilm hasil karne ke liye kisi raaste par chalta hai, Allah uske liye Jannat ka raasta aasaan farmata hai.",
+  "urdu": "رسول اللہ ﷺ نے فرمایا: جو شخص کسی مومن کی دنیا کی تکلیفوں میں سے کوئی تکلیف دور کرتا ہے، اللہ قیامت کے دن اس کی تکلیفوں میں سے ایک تکلیف دور فرمائے گا۔ جو کسی تنگ دست کے لیے آسانی پیدا کرتا ہے، اللہ دنیا اور آخرت میں اس کے لیے آسانی پیدا فرمائے گا۔ جو کسی مسلمان کے عیب چھپاتا ہے، اللہ دنیا اور آخرت میں اس کے عیب چھپائے گا۔ اللہ اپنے بندے کی مدد میں رہتا ہے جب تک بندہ اپنے بھائی کی مدد میں رہتا ہے۔ جو علم حاصل کرنے کے لیے کسی راستے پر چلتا ہے، اللہ اس کے لیے جنت کا راستہ آسان فرماتا ہے۔",
+  "source": "Sahih Muslim 2699a",
+  "grade": "Sahih",
+  "url": "https://sunnah.com/muslim:2699a"
+}
 ];
