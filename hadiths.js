@@ -686,5 +686,60 @@ const hadiths = [
     "source": "Sahih al-Bukhari 5660",
     "grade": "Sahih",
     "url": "https://sunnah.com/bukhari:5660"
+  },
+  {
+    "id": 67,
+    "narrator": "Hazrat Tamim ad-Dari رضي الله عنه",
+    "arabic": "الدِّينُ النَّصِيحَةُ قُلْنَا لِمَنْ قَالَ لِلَّهِ وَلِكِتَابِهِ وَلِرَسُولِهِ وَلِأَئِمَّةِ الْمُسْلِمِينَ وَعَامَّتِهِمْ",
+    "english": "The religion is sincerity. We asked, 'To whom?' He replied, 'To Allah, His Book, His Messenger, the leaders of the Muslims, and their common people.'",
+    "romanUrdu": "Hazrat Tamim ad-Dari رضي الله عنه se riwayat hai ke Rasulullah ﷺ ne farmaya: Deen khair-khwahi ka naam hai. Humne poocha: Kis ke liye? Aap ﷺ ne farmaya: Allah ke liye, Uski Kitaab ke liye, Uske Rasool ke liye, Musalmanon ke hukmaranon aur aam Musalmanon ke liye. Yani Deen mein sachchi niyyat aur doosron ki bhalai chahna bohot zaroori hai.",
+    "urdu": "حضرت تمیم داری رضی اللہ عنہ سے روایت ہے کہ رسول اللہ ﷺ نے فرمایا: دین خیر خواہی کا نام ہے۔ ہم نے پوچھا: کس کے لیے؟ آپ ﷺ نے فرمایا: اللہ کے لیے، اس کی کتاب کے لیے، اس کے رسول کے لیے، مسلمانوں کے حکمرانوں اور عام مسلمانوں کے لیے۔ یعنی دین میں سچی نیت اور دوسروں کی بھلائی چاہنا بہت ضروری ہے۔",
+    "source": "Sahih Muslim 55a",
+    "grade": "Sahih",
+    "url": "https://sunnah.com/muslim:55a"
+  },
+  {
+    "id": 68,
+    "narrator": "Hazrat Abu Dharr رضي الله عنه",
+    "arabic": "لَا تَحْقِرَنَّ مِنَ الْمَعْرُوفِ شَيْئًا وَلَوْ أَنْ تَلْقَى أَخَاكَ بِوَجْهٍ طَلْقٍ",
+    "english": "Do not consider any good deed insignificant, even if it is just meeting your brother with a cheerful face.",
+    "romanUrdu": "Hazrat Abu Dharr رضي الله عنه se riwayat hai ke Rasulullah ﷺ ne farmaya: Kisi bhi neki ko chhota mat samjho, chahe tum apne bhai se muskurate hue chehre ke saath milo. Yani ek muskurahat bhi neki hai. Chhote achhe kaam ko bhi ahmiyat deni chahiye.",
+    "urdu": "حضرت ابوذر رضی اللہ عنہ سے روایت ہے کہ رسول اللہ ﷺ نے فرمایا: کسی بھی نیکی کو چھوٹا نہ سمجھو، چاہے تم اپنے بھائی سے مسکراتے ہوئے چہرے کے ساتھ ملو۔ یعنی ایک مسکراہٹ بھی نیکی ہے۔ چھوٹے اچھے کاموں کو بھی اہمیت دینی چاہیے۔",
+    "source": "Sahih Muslim 2626; Riyad as-Salihin 121",
+    "grade": "Sahih",
+    "url": "https://sunnah.com/riyadussalihin:introduction/121"
+  },
+  {
+    "id": 69,
+    "narrator": "Hazrat Aishah رضي الله عنها",
+    "arabic": "إِنَّ اللَّهَ رَفِيقٌ يُحِبُّ الرِّفْقَ وَيُعْطِي عَلَى الرِّفْقِ مَا لَا يُعْطِي عَلَى الْعُنْفِ",
+    "english": "Allah is Gentle and loves gentleness. He grants through gentleness what He does not grant through harshness.",
+    "romanUrdu": "Hazrat Aishah رضي الله عنها se riwayat hai ke Rasulullah ﷺ ne farmaya: Beshak Allah narmi karne wala hai aur narmi ko pasand farmata hai. Woh narmi par woh ajr deta hai jo sakhti par nahi deta. Yani logon ke saath narmi aur achhe akhlaq se pesh aana chahiye.",
+    "urdu": "حضرت عائشہ رضی اللہ عنہا سے روایت ہے کہ رسول اللہ ﷺ نے فرمایا: بے شک اللہ نرمی کرنے والا ہے اور نرمی کو پسند فرماتا ہے۔ وہ نرمی پر وہ اجر دیتا ہے جو سختی پر نہیں دیتا۔ یعنی لوگوں کے ساتھ نرمی اور اچھے اخلاق سے پیش آنا چاہیے۔",
+    "source": "Sahih Muslim 2593",
+    "grade": "Sahih",
+    "url": "https://sunnah.com/muslim:2593"
+  },
+  {
+    "id": 70,
+    "narrator": "Hazrat Abu Hurairah رضي الله عنه",
+    "arabic": "لَيْسَ الشَّدِيدُ بِالصُّرَعَةِ إِنَّمَا الشَّدِيدُ الَّذِي يَمْلِكُ نَفْسَهُ عِنْدَ الْغَضَبِ",
+    "english": "The strong person is not the one who overpowers others in wrestling. The truly strong person is the one who controls himself when angry.",
+    "romanUrdu": "Hazrat Abu Hurairah رضي الله عنه se riwayat hai ke Rasulullah ﷺ ne farmaya: Taqatwar woh nahi jo kushti mein doosron ko gira de. Asal taqatwar woh hai jo ghusse ke waqt apne aap par qaboo rakhe. Yani apne ghusse ko control karna asli taqat hai.",
+    "urdu": "حضرت ابو ہریرہ رضی اللہ عنہ سے روایت ہے کہ رسول اللہ ﷺ نے فرمایا: طاقتور وہ نہیں جو کشتی میں دوسروں کو گرا دے۔ اصل طاقتور وہ ہے جو غصے کے وقت اپنے آپ پر قابو رکھے۔ یعنی اپنے غصے کو قابو میں رکھنا ہی اصل طاقت ہے۔",
+    "source": "Sahih al-Bukhari 6114",
+    "grade": "Sahih",
+    "url": "https://sunnah.com/bukhari:6114"
+  },
+  {
+    "id": 71,
+    "narrator": "Hazrat Aishah رضي الله عنها",
+    "arabic": "إِنَّ اللَّهَ يُحِبُّ الرِّفْقَ فِي الْأَمْرِ كُلِّهِ",
+    "english": "Allah loves gentleness in every matter.",
+    "romanUrdu": "Hazrat Aishah رضي الله عنها se riwayat hai ke Rasulullah ﷺ ne farmaya: Beshak Allah har maamle mein narmi ko pasand farmata hai. Yani sirf baat karne mein nahi, balki zindagi ke har maamle mein narmi apnani chahiye.",
+    "urdu": "حضرت عائشہ رضی اللہ عنہا سے روایت ہے کہ رسول اللہ ﷺ نے فرمایا: بے شک اللہ ہر معاملے میں نرمی کو پسند فرماتا ہے۔ یعنی صرف بات کرنے میں نہیں بلکہ زندگی کے ہر معاملے میں نرمی اختیار کرنی چاہیے۔",
+    "source": "Sahih al-Bukhari 6024",
+    "grade": "Sahih",
+    "url": "https://sunnah.com/bukhari:6024"
   }
 ];
